@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:26:32.005756+00:00",
+ "generated": "2026-11-29T10:59:51.050797+00:00",
  "note": "Public, read-only agent telemetry. Paper page never trades real funds.",
  "sol_sniper": {
   "closed_trades": 442,
@@ -371,7 +371,7 @@
  },
  "polycopy": {
   "summary": {
-   "updated": "2026-11-29T05:26:07",
+   "updated": "2026-11-29T05:59:32",
    "cash": 20.4849,
    "trades": 60,
    "open": 9,
@@ -524,7 +524,7 @@
  },
  "btc_ladder": {
   "summary": {
-   "updated": "2026-11-29T05:26:00-05:00",
+   "updated": "2026-11-29T05:56:17-05:00",
    "name": "BTC Ladder (live)",
    "mode": "LIVE",
    "pairs": 37,
@@ -535,7 +535,7 @@
    "wins": 0,
    "losses": 0,
    "realized_pnl": 0,
-   "unrealized_pnl": 160.6147,
+   "unrealized_pnl": 160.5847,
    "paper_cash": 960.0,
    "live_caps": {
     "per_trade": 3.0,
@@ -569,9 +569,9 @@
     "horizon": "year-2026",
     "kind": "dip",
     "strike": 50000,
-    "intl_yes": 0.3755,
+    "intl_yes": 0.3775,
     "us_yes": 0.34,
-    "gap_points": 3.55,
+    "gap_points": 3.75,
     "cheaper": "us",
     "both_open": true
    },
@@ -579,9 +579,9 @@
     "horizon": "nov-2026",
     "kind": "dip",
     "strike": 52500,
-    "intl_yes": 0.0595,
+    "intl_yes": 0.0585,
     "us_yes": 0.03,
-    "gap_points": 2.95,
+    "gap_points": 2.85,
     "cheaper": "us",
     "both_open": true
    },
@@ -592,16 +592,6 @@
     "intl_yes": 0.635,
     "us_yes": 0.61,
     "gap_points": 2.5,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "nov-2026",
-    "kind": "dip",
-    "strike": 55000,
-    "intl_yes": 0.189,
-    "us_yes": 0.17,
-    "gap_points": 1.9,
     "cheaper": "us",
     "both_open": true
    },
@@ -628,11 +618,11 @@
    {
     "horizon": "nov-2026",
     "kind": "dip",
-    "strike": 47500,
-    "intl_yes": 0.008,
-    "us_yes": 0.02,
+    "strike": 55000,
+    "intl_yes": 0.182,
+    "us_yes": 0.17,
     "gap_points": 1.2,
-    "cheaper": "intl",
+    "cheaper": "us",
     "both_open": true
    },
    {
@@ -642,6 +632,16 @@
     "intl_yes": 0.0885,
     "us_yes": 0.1,
     "gap_points": 1.15,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "nov-2026",
+    "kind": "dip",
+    "strike": 47500,
+    "intl_yes": 0.009,
+    "us_yes": 0.02,
+    "gap_points": 1.1,
     "cheaper": "intl",
     "both_open": true
    },
@@ -736,16 +736,6 @@
     "both_open": true
    },
    {
-    "horizon": "year-2026",
-    "kind": "dip",
-    "strike": 45000,
-    "intl_yes": 0.1555,
-    "us_yes": 0.15,
-    "gap_points": 0.55,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
     "horizon": "nov-2026",
     "kind": "dip",
     "strike": 45000,
@@ -753,6 +743,16 @@
     "us_yes": 0.01,
     "gap_points": 0.5,
     "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "dip",
+    "strike": 45000,
+    "intl_yes": 0.155,
+    "us_yes": 0.15,
+    "gap_points": 0.5,
+    "cheaper": "us",
     "both_open": true
    },
    {
@@ -935,8 +935,8 @@
     "strike": 50000,
     "gap_at_open": 31.45,
     "opened_at": "2026-11-24T06:47:33-05:00",
-    "u_pnl": 159.3839,
-    "mtm": 179.3839,
+    "u_pnl": 159.3539,
+    "mtm": 179.3539,
     "mode": "PAPER",
     "legs": [
      {
@@ -1221,16 +1221,16 @@
  },
  "btc_longshort": {
   "summary": {
-   "updated": "2026-11-29T05:23:11-05:00",
+   "updated": "2026-11-29T05:55:46-05:00",
    "name": "BTC Long/Short (live)",
    "mode": "LIVE",
-   "signal": "FLAT",
-   "btc_px": 58377.78,
+   "signal": "SHORT",
+   "btc_px": 58378.51,
    "etf_date": "27 Nov 2026",
    "etf_total_m": -389.0,
    "etf_positive": false,
    "reasons": [
-    "BTC 58377.78 has not held above $60,000 for 4h (4h low 58179.11)"
+    "BTC 58378.51 stayed below $58,700 for 1h+ (1h high 58597.62)"
    ],
    "open": 0,
    "working": 0,
@@ -1250,19 +1250,19 @@
    "live_ready": true,
    "live_blockers": [],
    "scorecard_due": "2026-12-01",
-   "markets_scanned": 187
+   "markets_scanned": 167
   },
   "signal": {
-   "state": "FLAT",
+   "state": "SHORT",
    "reasons": [
-    "BTC 58377.78 has not held above $60,000 for 4h (4h low 58179.11)"
+    "BTC 58378.51 stayed below $58,700 for 1h+ (1h high 58597.62)"
    ],
    "details": {
-    "price": 58377.78,
+    "price": 58378.51,
     "held_4h_above_60k": false,
-    "below_58700_1h": false,
+    "below_58700_1h": true,
     "min_low_4h": 58179.11,
-    "max_high_1h": 58784.15,
+    "max_high_1h": 58597.62,
     "candles_4h": 48,
     "candles_1h": 12,
     "btc_source": "coinbase"
@@ -1278,7 +1278,7 @@
    "btc": {
     "ok": true,
     "source": "coinbase",
-    "price": 58377.78
+    "price": 58378.51
    }
   },
   "positions": [],
@@ -1286,104 +1286,142 @@
   "closed_recent": [],
   "events": [
    {
-    "ev": "signal",
-    "ts": "2026-11-29T05:23:09-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:46-05:00",
+    "why": "wide_spread",
+    "slug": "will-ethbtc-dip-to-0pt0265-november-23-29-2026",
+    "title": "Will ETH/BTC dip to 0.0265 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T05:18:06-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:45-05:00",
+    "why": "wide_spread",
+    "slug": "will-ethbtc-dip-to-0pt0270-november-23-29-2026",
+    "title": "Will ETH/BTC dip to 0.0270 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T05:13:03-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:45-05:00",
+    "why": "wide_spread",
+    "slug": "will-ethbtc-dip-to-0pt0275-november-23-29-2026",
+    "title": "Will ETH/BTC dip to 0.0275 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T05:08:00-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:45-05:00",
+    "why": "wide_spread",
+    "slug": "will-ethbtc-reach-0pt0295-november-23-29-2026",
+    "title": "Will ETH/BTC reach 0.0295 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T05:02:57-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:45-05:00",
+    "why": "wide_spread",
+    "slug": "will-ethbtc-reach-0pt0300-november-23-29-2026",
+    "title": "Will ETH/BTC reach 0.0300 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:57:54-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:45-05:00",
+    "why": "wide_spread",
+    "slug": "will-ethbtc-reach-0pt0310-november-23-29-2026",
+    "title": "Will ETH/BTC reach 0.0310 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:52:51-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:45-05:00",
+    "why": "extreme_price",
+    "slug": "will-the-bitcoin-volatility-index-dip-to-30-by-november-30",
+    "title": "Will the Bitcoin Volatility Index dip to 30 by November 30?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:47:48-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:45-05:00",
+    "why": "extreme_price",
+    "slug": "will-the-bitcoin-volatility-index-dip-to-35-by-november-30",
+    "title": "Will the Bitcoin Volatility Index dip to 35 by November 30?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:42:46-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:45-05:00",
+    "why": "min_size_exceeds_cap",
+    "slug": "will-bitcoin-reach-60k-november-23-29-2026-from-november-28"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:37:42-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:44-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-reach-62k-november-23-29-2026-from-november-27",
+    "title": "Will Bitcoin reach $62,000 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:32:37-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:44-05:00",
+    "why": "min_size_exceeds_cap",
+    "slug": "will-bitcoin-dip-to-58k-november-23-29-2026-from-november-25"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:27:34-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:44-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-reach-64k-november-23-29-2026-from-november-23",
+    "title": "Will Bitcoin reach $64,000 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:22:31-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:44-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-dip-to-48k-november-23-29-2026",
+    "title": "Will Bitcoin dip to $48,000 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:17:28-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:44-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-dip-to-50k-november-23-29-2026",
+    "title": "Will Bitcoin dip to $50,000 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:12:25-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:44-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-dip-to-52k-november-23-29-2026",
+    "title": "Will Bitcoin dip to $52,000 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:07:23-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:44-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-dip-to-54k-november-23-29-2026",
+    "title": "Will Bitcoin dip to $54,000 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T04:02:20-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:43-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-reach-66k-november-23-29-2026",
+    "title": "Will Bitcoin reach $66,000 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T03:57:17-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:43-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-reach-68k-november-23-29-2026",
+    "title": "Will Bitcoin reach $68,000 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T03:52:14-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:43-05:00",
+    "why": "no_book",
+    "slug": "will-bitcoin-reach-70k-november-23-29-2026",
+    "title": "Will Bitcoin reach $70,000 November 23-29?"
    },
    {
-    "ev": "signal",
-    "ts": "2026-11-29T03:47:11-05:00",
-    "signal": "FLAT"
+    "ev": "skip_market",
+    "ts": "2026-11-29T05:55:43-05:00",
+    "why": "no_book",
+    "slug": "will-bitcoin-reach-72k-november-23-29-2026",
+    "title": "Will Bitcoin reach $72,000 November 23-29?"
    }
   ],
   "live": {
