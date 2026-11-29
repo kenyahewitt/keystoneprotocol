@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T19:00:41.273736+00:00",
+ "generated": "2026-11-29T19:32:28.794003+00:00",
  "note": "Public, read-only agent telemetry. Paper page never trades real funds.",
  "sol_sniper": {
   "closed_trades": 442,
@@ -371,7 +371,7 @@
  },
  "polycopy": {
   "summary": {
-   "updated": "2026-11-29T14:00:13",
+   "updated": "2026-11-29T14:32:17",
    "cash": 20.4849,
    "trades": 60,
    "open": 9,
@@ -524,7 +524,7 @@
  },
  "btc_ladder": {
   "summary": {
-   "updated": "2026-11-29T13:55:40-05:00",
+   "updated": "2026-11-29T14:32:02-05:00",
    "name": "BTC Ladder (live)",
    "mode": "LIVE",
    "pairs": 37,
@@ -535,7 +535,7 @@
    "wins": 0,
    "losses": 0,
    "realized_pnl": 0,
-   "unrealized_pnl": 136.9446,
+   "unrealized_pnl": 126.9971,
    "paper_cash": 960.0,
    "live_caps": {
     "per_trade": 3.0,
@@ -552,7 +552,7 @@
     "intl": 69,
     "us": 42
    },
-   "consistency_flags": 0
+   "consistency_flags": 2
   },
   "pairs": [
    {
@@ -560,29 +560,69 @@
     "kind": "reach",
     "strike": 90000,
     "intl_yes": 1.0,
-    "us_yes": 0.03,
-    "gap_points": 97.0,
+    "us_yes": 0.04,
+    "gap_points": 96.0,
     "cheaper": "us",
     "both_open": false
+   },
+   {
+    "horizon": "nov-2026",
+    "kind": "dip",
+    "strike": 52500,
+    "intl_yes": 0.0115,
+    "us_yes": 0.05,
+    "gap_points": 3.85,
+    "cheaper": "intl",
+    "both_open": true
    },
    {
     "horizon": "nov-2026",
     "kind": "reach",
     "strike": 82500,
     "intl_yes": 0.0015,
-    "us_yes": 0.05,
-    "gap_points": 4.85,
+    "us_yes": 0.04,
+    "gap_points": 3.85,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "dip",
+    "strike": 45000,
+    "intl_yes": 0.1145,
+    "us_yes": 0.15,
+    "gap_points": 3.55,
     "cheaper": "intl",
     "both_open": true
    },
    {
     "horizon": "nov-2026",
     "kind": "dip",
-    "strike": 52500,
-    "intl_yes": 0.01,
-    "us_yes": 0.04,
-    "gap_points": 3.0,
+    "strike": 47500,
+    "intl_yes": 0.0015,
+    "us_yes": 0.03,
+    "gap_points": 2.85,
     "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "dip",
+    "strike": 55000,
+    "intl_yes": 0.515,
+    "us_yes": 0.54,
+    "gap_points": 2.5,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "nov-2026",
+    "kind": "dip",
+    "strike": 55000,
+    "intl_yes": 0.0435,
+    "us_yes": 0.02,
+    "gap_points": 2.35,
+    "cheaper": "us",
     "both_open": true
    },
    {
@@ -598,21 +638,11 @@
    {
     "horizon": "year-2026",
     "kind": "dip",
-    "strike": 45000,
-    "intl_yes": 0.1315,
-    "us_yes": 0.15,
-    "gap_points": 1.85,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "nov-2026",
-    "kind": "dip",
-    "strike": 47500,
-    "intl_yes": 0.002,
-    "us_yes": 0.02,
-    "gap_points": 1.8,
-    "cheaper": "intl",
+    "strike": 50000,
+    "intl_yes": 0.2835,
+    "us_yes": 0.27,
+    "gap_points": 1.35,
+    "cheaper": "us",
     "both_open": true
    },
    {
@@ -717,16 +747,6 @@
    },
    {
     "horizon": "year-2026",
-    "kind": "dip",
-    "strike": 55000,
-    "intl_yes": 0.545,
-    "us_yes": 0.54,
-    "gap_points": 0.5,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "year-2026",
     "kind": "reach",
     "strike": 150000,
     "intl_yes": 0.0055,
@@ -756,16 +776,6 @@
     "both_open": true
    },
    {
-    "horizon": "year-2026",
-    "kind": "dip",
-    "strike": 50000,
-    "intl_yes": 0.287,
-    "us_yes": 0.29,
-    "gap_points": 0.3,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
     "horizon": "nov-2026",
     "kind": "dip",
     "strike": 50000,
@@ -789,19 +799,9 @@
     "horizon": "year-2026",
     "kind": "reach",
     "strike": 120000,
-    "intl_yes": 0.0085,
+    "intl_yes": 0.008,
     "us_yes": 0.01,
-    "gap_points": 0.15,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "nov-2026",
-    "kind": "dip",
-    "strike": 55000,
-    "intl_yes": 0.0395,
-    "us_yes": 0.04,
-    "gap_points": 0.05,
+    "gap_points": 0.2,
     "cheaper": "intl",
     "both_open": true
    },
@@ -935,8 +935,8 @@
     "strike": 50000,
     "gap_at_open": 31.45,
     "opened_at": "2026-11-24T06:47:33-05:00",
-    "u_pnl": 135.7138,
-    "mtm": 155.7138,
+    "u_pnl": 125.7663,
+    "mtm": 145.7663,
     "mode": "PAPER",
     "legs": [
      {
@@ -992,7 +992,28 @@
    }
   ],
   "closed_recent": [],
-  "consistency": [],
+  "consistency": [
+   {
+    "venue": "us",
+    "horizon": "nov-2026",
+    "kind": "dip",
+    "a": 47500,
+    "a_yes": 0.03,
+    "b": 50000,
+    "b_yes": 0.01,
+    "break_points": 2.0
+   },
+   {
+    "venue": "us",
+    "horizon": "nov-2026",
+    "kind": "dip",
+    "a": 52500,
+    "a_yes": 0.05,
+    "b": 55000,
+    "b_yes": 0.02,
+    "break_points": 3.0
+   }
+  ],
   "events": [
    {
     "ev": "start",
@@ -1210,16 +1231,16 @@
  },
  "btc_longshort": {
   "summary": {
-   "updated": "2026-11-29T13:56:33-05:00",
+   "updated": "2026-11-29T14:31:54-05:00",
    "name": "BTC Long/Short (live)",
    "mode": "LIVE",
    "signal": "FLAT",
-   "btc_px": 60567.75,
+   "btc_px": 60298.52,
    "etf_date": "27 Nov 2026",
    "etf_total_m": -389.0,
    "etf_positive": false,
    "reasons": [
-    "BTC 60567.75 has not held above $60,000 for 4h (4h low 59747.51)"
+    "BTC 60298.52 has not held above $60,000 for 4h (4h low 59754.69)"
    ],
    "open": 0,
    "working": 0,
@@ -1239,19 +1260,19 @@
    "live_ready": true,
    "live_blockers": [],
    "scorecard_due": "2026-12-01",
-   "markets_scanned": 160
+   "markets_scanned": 161
   },
   "signal": {
    "state": "FLAT",
    "reasons": [
-    "BTC 60567.75 has not held above $60,000 for 4h (4h low 59747.51)"
+    "BTC 60298.52 has not held above $60,000 for 4h (4h low 59754.69)"
    ],
    "details": {
-    "price": 60567.75,
+    "price": 60298.52,
     "held_4h_above_60k": false,
     "below_58700_1h": false,
-    "min_low_4h": 59747.51,
-    "max_high_1h": 60927.99,
+    "min_low_4h": 59754.69,
+    "max_high_1h": 60792.06,
     "candles_4h": 48,
     "candles_1h": 12,
     "btc_source": "coinbase"
@@ -1267,13 +1288,48 @@
    "btc": {
     "ok": true,
     "source": "coinbase",
-    "price": 60567.75
+    "price": 60298.52
    }
   },
   "positions": [],
   "working_orders": [],
   "closed_recent": [],
   "events": [
+   {
+    "ev": "signal",
+    "ts": "2026-11-29T14:31:52-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-11-29T14:26:50-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-11-29T14:21:47-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-11-29T14:16:44-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-11-29T14:11:41-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-11-29T14:06:38-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-11-29T14:01:34-05:00",
+    "signal": "FLAT"
+   },
    {
     "ev": "signal",
     "ts": "2026-11-29T13:56:31-05:00",
@@ -1337,41 +1393,6 @@
    {
     "ev": "signal",
     "ts": "2026-11-29T12:55:43-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-11-29T12:50:39-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-11-29T12:45:35-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-11-29T12:40:32-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-11-29T12:35:29-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-11-29T12:30:25-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-11-29T12:25:21-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-11-29T12:20:17-05:00",
     "signal": "FLAT"
    }
   ],
