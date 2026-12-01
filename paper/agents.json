@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:28:14.501068+00:00",
+ "generated": "2026-12-01T21:54:28.019633+00:00",
  "note": "Public, read-only agent telemetry. Paper page never trades real funds.",
  "sol_sniper": {
   "closed_trades": 443,
@@ -371,7 +371,7 @@
  },
  "polycopy": {
   "summary": {
-   "updated": "2026-12-01T16:27:52",
+   "updated": "2026-12-01T16:54:19",
    "cash": 20.4849,
    "trades": 60,
    "open": 9,
@@ -524,7 +524,7 @@
  },
  "btc_ladder": {
   "summary": {
-   "updated": "2026-12-01T16:27:31-05:00",
+   "updated": "2026-12-01T16:51:47-05:00",
    "name": "BTC Ladder (live)",
    "mode": "LIVE",
    "pairs": 33,
@@ -535,7 +535,7 @@
    "wins": 0,
    "losses": 0,
    "realized_pnl": 0,
-   "unrealized_pnl": 199.5483,
+   "unrealized_pnl": 199.9782,
    "paper_cash": 800.0,
    "live_caps": {
     "per_trade": 3.0,
@@ -569,9 +569,9 @@
     "horizon": "dec-2026",
     "kind": "dip",
     "strike": 50000,
-    "intl_yes": 0.24,
+    "intl_yes": 0.235,
     "us_yes": 0.19,
-    "gap_points": 5.0,
+    "gap_points": 4.5,
     "cheaper": "us",
     "both_open": true
    },
@@ -589,29 +589,9 @@
     "horizon": "dec-2026",
     "kind": "dip",
     "strike": 40000,
-    "intl_yes": 0.0485,
+    "intl_yes": 0.048,
     "us_yes": 0.01,
-    "gap_points": 3.85,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 55000,
-    "intl_yes": 0.505,
-    "us_yes": 0.47,
-    "gap_points": 3.5,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 57500,
-    "intl_yes": 0.675,
-    "us_yes": 0.64,
-    "gap_points": 3.5,
+    "gap_points": 3.8,
     "cheaper": "us",
     "both_open": true
    },
@@ -666,12 +646,32 @@
     "both_open": true
    },
    {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 55000,
+    "intl_yes": 0.495,
+    "us_yes": 0.47,
+    "gap_points": 2.5,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 57500,
+    "intl_yes": 0.665,
+    "us_yes": 0.64,
+    "gap_points": 2.5,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
     "horizon": "year-2026",
     "kind": "dip",
     "strike": 50000,
-    "intl_yes": 0.2495,
+    "intl_yes": 0.251,
     "us_yes": 0.23,
-    "gap_points": 1.95,
+    "gap_points": 2.1,
     "cheaper": "us",
     "both_open": true
    },
@@ -679,9 +679,9 @@
     "horizon": "year-2026",
     "kind": "dip",
     "strike": 45000,
-    "intl_yes": 0.0915,
+    "intl_yes": 0.0925,
     "us_yes": 0.11,
-    "gap_points": 1.85,
+    "gap_points": 1.75,
     "cheaper": "intl",
     "both_open": true
    },
@@ -895,8 +895,8 @@
     "strike": 50000,
     "gap_at_open": 31.45,
     "opened_at": "2026-11-24T06:47:33-05:00",
-    "u_pnl": 106.2772,
-    "mtm": 126.2772,
+    "u_pnl": 106.2547,
+    "mtm": 126.2547,
     "mode": "PAPER",
     "legs": [
      {
@@ -957,8 +957,8 @@
     "strike": 40000,
     "gap_at_open": 43.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 36.2436,
-    "mtm": 56.2436,
+    "u_pnl": 36.2308,
+    "mtm": 56.2308,
     "mode": "PAPER",
     "legs": [
      {
@@ -1143,8 +1143,8 @@
     "strike": 57500,
     "gap_at_open": 17.5,
     "opened_at": "2026-12-01T00:23:35-05:00",
-    "u_pnl": 5.608,
-    "mtm": 25.608,
+    "u_pnl": 6.0732,
+    "mtm": 26.0732,
     "mode": "PAPER",
     "legs": [
      {
@@ -1418,16 +1418,16 @@
  },
  "btc_longshort": {
   "summary": {
-   "updated": "2026-12-01T16:27:38-05:00",
+   "updated": "2026-12-01T16:52:53-05:00",
    "name": "BTC Long/Short (live)",
    "mode": "LIVE",
    "signal": "FLAT",
-   "btc_px": 60248.46,
+   "btc_px": 60273.4,
    "etf_date": "01 Dec 2026",
    "etf_total_m": 0.0,
    "etf_positive": false,
    "reasons": [
-    "BTC 60248.46 held above $60,000 for 4h+ (4h low 60131.08)",
+    "BTC 60273.40 held above $60,000 for 4h+ (4h low 60131.08)",
     "US spot BTC ETF 01 Dec 2026 net +0.0m (farside.co.uk/btc)",
     "ETF flow is not positive \u2014 no LONG"
    ],
@@ -1449,21 +1449,21 @@
    "live_ready": true,
    "live_blockers": [],
    "scorecard_due": "2026-12-01",
-   "markets_scanned": 162
+   "markets_scanned": 141
   },
   "signal": {
    "state": "FLAT",
    "reasons": [
-    "BTC 60248.46 held above $60,000 for 4h+ (4h low 60131.08)",
+    "BTC 60273.40 held above $60,000 for 4h+ (4h low 60131.08)",
     "US spot BTC ETF 01 Dec 2026 net +0.0m (farside.co.uk/btc)",
     "ETF flow is not positive \u2014 no LONG"
    ],
    "details": {
-    "price": 60248.46,
+    "price": 60273.4,
     "held_4h_above_60k": true,
     "below_58700_1h": false,
     "min_low_4h": 60131.08,
-    "max_high_1h": 60569.8,
+    "max_high_1h": 60453.64,
     "candles_4h": 48,
     "candles_1h": 12,
     "btc_source": "coinbase"
@@ -1479,13 +1479,38 @@
    "btc": {
     "ok": true,
     "source": "coinbase",
-    "price": 60248.46
+    "price": 60273.4
    }
   },
   "positions": [],
   "working_orders": [],
   "closed_recent": [],
   "events": [
+   {
+    "ev": "signal",
+    "ts": "2026-12-01T16:52:51-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-12-01T16:47:49-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-12-01T16:42:45-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-12-01T16:37:42-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-12-01T16:32:39-05:00",
+    "signal": "FLAT"
+   },
    {
     "ev": "signal",
     "ts": "2026-12-01T16:27:36-05:00",
@@ -1559,31 +1584,6 @@
    {
     "ev": "signal",
     "ts": "2026-12-01T15:16:46-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-12-01T15:11:43-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-12-01T15:06:40-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-12-01T15:01:35-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-12-01T14:56:33-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-12-01T14:51:30-05:00",
     "signal": "FLAT"
    }
   ],
