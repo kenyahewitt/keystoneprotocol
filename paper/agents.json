@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:32:27.054926+00:00",
+ "generated": "2026-12-03T05:55:40.864192+00:00",
  "note": "Public, read-only agent telemetry. Paper page never trades real funds.",
  "sol_sniper": {
   "closed_trades": 443,
@@ -371,7 +371,7 @@
  },
  "polycopy": {
   "summary": {
-   "updated": "2026-12-03T00:32:11",
+   "updated": "2026-12-03T00:55:32",
    "cash": -0.08,
    "trades": 65,
    "open": 14,
@@ -381,7 +381,7 @@
    "realized_pnl": -38.4,
    "open_cost": 61.68,
    "avg_slippage_vs_leader": 0.0057,
-   "skips": 32333,
+   "skips": 32336,
    "fee_note": "taker fee = base_fee_bps/1e4*min(p,1-p)*shares, base_fee from clob /fee-rate per token (assumption)"
   },
   "events": [
@@ -524,18 +524,18 @@
  },
  "btc_ladder": {
   "summary": {
-   "updated": "2026-12-03T00:29:59-05:00",
+   "updated": "2026-12-03T00:54:14-05:00",
    "name": "BTC Ladder (live)",
    "mode": "LIVE",
-   "pairs": 33,
-   "pairs_open": 27,
+   "pairs": 34,
+   "pairs_open": 28,
    "gaps_over_15": 0,
-   "open": 10,
-   "closed": 0,
+   "open": 9,
+   "closed": 1,
    "wins": 0,
-   "losses": 0,
-   "realized_pnl": 0,
-   "unrealized_pnl": 247.7005,
+   "losses": 1,
+   "realized_pnl": -20.0,
+   "unrealized_pnl": 285.7505,
    "paper_cash": 800.0,
    "live_caps": {
     "per_trade": 3.0,
@@ -550,9 +550,9 @@
    },
    "markets_scanned": {
     "intl": 90,
-    "us": 35
+    "us": 36
    },
-   "consistency_flags": 0
+   "consistency_flags": 1
   },
   "pairs": [
    {
@@ -568,50 +568,10 @@
    {
     "horizon": "dec-2026",
     "kind": "dip",
-    "strike": 57500,
-    "intl_yes": 0.965,
-    "us_yes": 0.0,
-    "gap_points": 96.5,
-    "cheaper": "us",
-    "both_open": false
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "reach",
-    "strike": 67500,
-    "intl_yes": 0.215,
-    "us_yes": 0.27,
-    "gap_points": 5.5,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 55000,
-    "intl_yes": 0.695,
-    "us_yes": 0.65,
-    "gap_points": 4.5,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 50000,
-    "intl_yes": 0.35,
-    "us_yes": 0.31,
-    "gap_points": 4.0,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "reach",
-    "strike": 77500,
-    "intl_yes": 0.031,
-    "us_yes": 0.07,
-    "gap_points": 3.9,
+    "strike": 37500,
+    "intl_yes": 0.0445,
+    "us_yes": 0.1,
+    "gap_points": 5.55,
     "cheaper": "intl",
     "both_open": true
    },
@@ -619,8 +579,28 @@
     "horizon": "dec-2026",
     "kind": "dip",
     "strike": 45000,
-    "intl_yes": 0.155,
+    "intl_yes": 0.175,
     "us_yes": 0.12,
+    "gap_points": 5.5,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "reach",
+    "strike": 77500,
+    "intl_yes": 0.0305,
+    "us_yes": 0.07,
+    "gap_points": 3.95,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 50000,
+    "intl_yes": 0.385,
+    "us_yes": 0.35,
     "gap_points": 3.5,
     "cheaper": "us",
     "both_open": true
@@ -629,18 +609,38 @@
     "horizon": "dec-2026",
     "kind": "reach",
     "strike": 80000,
-    "intl_yes": 0.022,
+    "intl_yes": 0.0215,
     "us_yes": 0.05,
-    "gap_points": 2.8,
+    "gap_points": 2.85,
     "cheaper": "intl",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "reach",
+    "strike": 67500,
+    "intl_yes": 0.195,
+    "us_yes": 0.17,
+    "gap_points": 2.5,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "reach",
     "strike": 75000,
-    "intl_yes": 0.055,
-    "us_yes": 0.08,
+    "intl_yes": 0.045,
+    "us_yes": 0.07,
+    "gap_points": 2.5,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "dip",
+    "strike": 55000,
+    "intl_yes": 0.715,
+    "us_yes": 0.74,
     "gap_points": 2.5,
     "cheaper": "intl",
     "both_open": true
@@ -649,9 +649,69 @@
     "horizon": "dec-2026",
     "kind": "reach",
     "strike": 82500,
-    "intl_yes": 0.0175,
+    "intl_yes": 0.0165,
     "us_yes": 0.04,
-    "gap_points": 2.25,
+    "gap_points": 2.35,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "dip",
+    "strike": 40000,
+    "intl_yes": 0.0885,
+    "us_yes": 0.11,
+    "gap_points": 2.15,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "dip",
+    "strike": 45000,
+    "intl_yes": 0.1575,
+    "us_yes": 0.14,
+    "gap_points": 1.75,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 52500,
+    "intl_yes": 0.525,
+    "us_yes": 0.51,
+    "gap_points": 1.5,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 55000,
+    "intl_yes": 0.755,
+    "us_yes": 0.74,
+    "gap_points": 1.5,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "reach",
+    "strike": 65000,
+    "intl_yes": 0.335,
+    "us_yes": 0.35,
+    "gap_points": 1.5,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "reach",
+    "strike": 72500,
+    "intl_yes": 0.075,
+    "us_yes": 0.09,
+    "gap_points": 1.5,
     "cheaper": "intl",
     "both_open": true
    },
@@ -659,9 +719,19 @@
     "horizon": "year-2026",
     "kind": "dip",
     "strike": 50000,
-    "intl_yes": 0.3495,
-    "us_yes": 0.33,
-    "gap_points": 1.95,
+    "intl_yes": 0.38,
+    "us_yes": 0.37,
+    "gap_points": 1.0,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 40000,
+    "intl_yes": 0.0885,
+    "us_yes": 0.08,
+    "gap_points": 0.85,
     "cheaper": "us",
     "both_open": true
    },
@@ -670,39 +740,9 @@
     "kind": "reach",
     "strike": 250000,
     "intl_yes": 0.0015,
-    "us_yes": 0.02,
-    "gap_points": 1.85,
+    "us_yes": 0.01,
+    "gap_points": 0.85,
     "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 40000,
-    "intl_yes": 0.076,
-    "us_yes": 0.06,
-    "gap_points": 1.6,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "reach",
-    "strike": 70000,
-    "intl_yes": 0.125,
-    "us_yes": 0.11,
-    "gap_points": 1.5,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "year-2026",
-    "kind": "dip",
-    "strike": 45000,
-    "intl_yes": 0.1505,
-    "us_yes": 0.14,
-    "gap_points": 1.05,
-    "cheaper": "us",
     "both_open": true
    },
    {
@@ -713,16 +753,6 @@
     "us_yes": 0.01,
     "gap_points": 0.7,
     "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "year-2026",
-    "kind": "dip",
-    "strike": 40000,
-    "intl_yes": 0.0765,
-    "us_yes": 0.07,
-    "gap_points": 0.65,
-    "cheaper": "us",
     "both_open": true
    },
    {
@@ -749,8 +779,8 @@
     "horizon": "dec-2026",
     "kind": "dip",
     "strike": 42500,
-    "intl_yes": 0.095,
-    "us_yes": 0.09,
+    "intl_yes": 0.105,
+    "us_yes": 0.1,
     "gap_points": 0.5,
     "cheaper": "us",
     "both_open": true
@@ -759,28 +789,8 @@
     "horizon": "dec-2026",
     "kind": "dip",
     "strike": 47500,
-    "intl_yes": 0.205,
-    "us_yes": 0.21,
-    "gap_points": 0.5,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 52500,
-    "intl_yes": 0.465,
-    "us_yes": 0.46,
-    "gap_points": 0.5,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "reach",
-    "strike": 65000,
-    "intl_yes": 0.345,
-    "us_yes": 0.35,
+    "intl_yes": 0.235,
+    "us_yes": 0.24,
     "gap_points": 0.5,
     "cheaper": "intl",
     "both_open": true
@@ -788,19 +798,9 @@
    {
     "horizon": "dec-2026",
     "kind": "reach",
-    "strike": 72500,
-    "intl_yes": 0.085,
-    "us_yes": 0.09,
-    "gap_points": 0.5,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "year-2026",
-    "kind": "dip",
-    "strike": 55000,
-    "intl_yes": 0.675,
-    "us_yes": 0.67,
+    "strike": 70000,
+    "intl_yes": 0.115,
+    "us_yes": 0.11,
     "gap_points": 0.5,
     "cheaper": "us",
     "both_open": true
@@ -844,6 +844,16 @@
     "gap_points": 0.25,
     "cheaper": "intl",
     "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 57500,
+    "intl_yes": 1.0,
+    "us_yes": 1.0,
+    "gap_points": 0.0,
+    "cheaper": "us",
+    "both_open": false
    },
    {
     "horizon": "nov-2026",
@@ -895,8 +905,8 @@
     "strike": 50000,
     "gap_at_open": 31.45,
     "opened_at": "2026-11-24T06:47:33-05:00",
-    "u_pnl": 154.7746,
-    "mtm": 174.7746,
+    "u_pnl": 174.3163,
+    "mtm": 194.3163,
     "mode": "PAPER",
     "legs": [
      {
@@ -926,8 +936,8 @@
     "strike": 250000,
     "gap_at_open": 34.75,
     "opened_at": "2026-11-24T06:53:36-05:00",
-    "u_pnl": 1.0769,
-    "mtm": 21.0769,
+    "u_pnl": 1.2308,
+    "mtm": 21.2308,
     "mode": "PAPER",
     "legs": [
      {
@@ -957,8 +967,8 @@
     "strike": 40000,
     "gap_at_open": 43.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 34.171,
-    "mtm": 54.171,
+    "u_pnl": 33.3804,
+    "mtm": 53.3804,
     "mode": "PAPER",
     "legs": [
      {
@@ -988,8 +998,8 @@
     "strike": 42500,
     "gap_at_open": 40.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 7.1,
-    "mtm": 27.1,
+    "u_pnl": 7.9,
+    "mtm": 27.9,
     "mode": "PAPER",
     "legs": [
      {
@@ -1019,8 +1029,8 @@
     "strike": 45000,
     "gap_at_open": 46.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 26.9,
-    "mtm": 46.9,
+    "u_pnl": 26.5,
+    "mtm": 46.5,
     "mode": "PAPER",
     "legs": [
      {
@@ -1050,8 +1060,8 @@
     "strike": 77500,
     "gap_at_open": 47.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 22.7133,
-    "mtm": 42.7133,
+    "u_pnl": 22.7233,
+    "mtm": 42.7233,
     "mode": "PAPER",
     "legs": [
      {
@@ -1081,8 +1091,8 @@
     "strike": 80000,
     "gap_at_open": 39.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 4.1055,
-    "mtm": 24.1055,
+    "u_pnl": 4.1155,
+    "mtm": 24.1155,
     "mode": "PAPER",
     "legs": [
      {
@@ -1112,8 +1122,8 @@
     "strike": 82500,
     "gap_at_open": 42.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 4.65,
-    "mtm": 24.65,
+    "u_pnl": 4.67,
+    "mtm": 24.67,
     "mode": "PAPER",
     "legs": [
      {
@@ -1137,48 +1147,14 @@
     ]
    },
    {
-    "key": "dec-2026|dip|57500",
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 57500,
-    "gap_at_open": 17.5,
-    "opened_at": "2026-12-01T00:23:35-05:00",
-    "u_pnl": -18.3721,
-    "mtm": 1.6279,
-    "mode": "PAPER",
-    "legs": [
-     {
-      "venue": "us",
-      "side": "YES",
-      "entry_yes": 0.61,
-      "entry_px": 0.61,
-      "spend": 10.0,
-      "shares": 16.3934,
-      "status": "settled",
-      "exit_yes": 0.0,
-      "exit_px": 0.0,
-      "exit_value": 0.0
-     },
-     {
-      "venue": "intl",
-      "side": "NO",
-      "entry_yes": 0.785,
-      "entry_px": 0.215,
-      "spend": 10.0,
-      "shares": 46.5116,
-      "status": "open"
-     }
-    ]
-   },
-   {
     "key": "dec-2026|dip|52500",
     "horizon": "dec-2026",
     "kind": "dip",
     "strike": 52500,
     "gap_at_open": 33.5,
     "opened_at": "2026-12-01T02:24:46-05:00",
-    "u_pnl": 10.5813,
-    "mtm": 30.5813,
+    "u_pnl": 10.9142,
+    "mtm": 30.9142,
     "mode": "PAPER",
     "legs": [
      {
@@ -1202,9 +1178,40 @@
     ]
    }
   ],
-  "closed_recent": [],
-  "consistency": [],
+  "closed_recent": [
+   {
+    "key": "dec-2026|dip|57500",
+    "realized_pnl": -20.0,
+    "closed_at": "2026-12-03T00:54:14-05:00",
+    "gap_at_open": 17.5
+   }
+  ],
+  "consistency": [
+   {
+    "venue": "us",
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "a": 37500,
+    "a_yes": 0.1,
+    "b": 40000,
+    "b_yes": 0.08,
+    "break_points": 2.0
+   }
+  ],
   "events": [
+   {
+    "ev": "paper_settle",
+    "ts": "2026-12-03T00:54:14-05:00",
+    "key": "dec-2026|dip|57500",
+    "gap": null,
+    "horizon": null,
+    "kind": null,
+    "strike": null,
+    "cheap": null,
+    "pnl": -20.0,
+    "order_id": null,
+    "tx": null
+   },
    {
     "ev": "paper_open",
     "ts": "2026-12-01T02:24:46-05:00",
@@ -1386,19 +1393,6 @@
     "pnl": null,
     "order_id": null,
     "tx": null
-   },
-   {
-    "ev": "live_blocked",
-    "ts": "2026-11-24T06:41:29-05:00",
-    "key": "year-2026|dip|50000",
-    "gap": null,
-    "horizon": null,
-    "kind": null,
-    "strike": null,
-    "cheap": null,
-    "pnl": null,
-    "order_id": null,
-    "tx": null
    }
   ],
   "live": {
@@ -1421,16 +1415,16 @@
  },
  "btc_longshort": {
   "summary": {
-   "updated": "2026-12-03T00:27:43-05:00",
+   "updated": "2026-12-03T00:53:00-05:00",
    "name": "BTC Long/Short (live)",
    "mode": "LIVE",
    "signal": "FLAT",
-   "btc_px": 57634.93,
+   "btc_px": 57131.31,
    "etf_date": "02 Dec 2026",
    "etf_total_m": 190.2,
    "etf_positive": true,
    "reasons": [
-    "BTC 57634.93 has not held above $60,000 for 4h (4h low 57634.93)"
+    "BTC 57131.31 has not held above $60,000 for 4h (4h low 56997.77)"
    ],
    "open": 0,
    "working": 0,
@@ -1450,19 +1444,19 @@
    "live_ready": true,
    "live_blockers": [],
    "scorecard_due": "2026-12-01",
-   "markets_scanned": 162
+   "markets_scanned": 139
   },
   "signal": {
    "state": "FLAT",
    "reasons": [
-    "BTC 57634.93 has not held above $60,000 for 4h (4h low 57634.93)"
+    "BTC 57131.31 has not held above $60,000 for 4h (4h low 56997.77)"
    ],
    "details": {
-    "price": 57634.93,
+    "price": 57131.31,
     "held_4h_above_60k": false,
     "below_58700_1h": false,
-    "min_low_4h": 57634.93,
-    "max_high_1h": 59130.79,
+    "min_low_4h": 56997.77,
+    "max_high_1h": 58709.96,
     "candles_4h": 48,
     "candles_1h": 12,
     "btc_source": "coinbase"
@@ -1478,13 +1472,38 @@
    "btc": {
     "ok": true,
     "source": "coinbase",
-    "price": 57634.93
+    "price": 57131.31
    }
   },
   "positions": [],
   "working_orders": [],
   "closed_recent": [],
   "events": [
+   {
+    "ev": "signal",
+    "ts": "2026-12-03T00:52:58-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-12-03T00:47:55-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-12-03T00:42:50-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-12-03T00:37:47-05:00",
+    "signal": "FLAT"
+   },
+   {
+    "ev": "signal",
+    "ts": "2026-12-03T00:32:44-05:00",
+    "signal": "FLAT"
+   },
    {
     "ev": "signal",
     "ts": "2026-12-03T00:27:41-05:00",
@@ -1558,31 +1577,6 @@
    {
     "ev": "signal",
     "ts": "2026-12-02T23:16:55-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-12-02T23:11:52-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-12-02T23:06:49-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-12-02T23:01:45-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-12-02T22:56:42-05:00",
-    "signal": "FLAT"
-   },
-   {
-    "ev": "signal",
-    "ts": "2026-12-02T22:51:39-05:00",
     "signal": "FLAT"
    }
   ],
