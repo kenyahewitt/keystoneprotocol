@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:58:51.191923+00:00",
+ "generated": "2026-12-04T07:25:13.377793+00:00",
  "note": "Public, read-only agent telemetry. Paper page never trades real funds.",
  "sol_sniper": {
   "closed_trades": 443,
@@ -371,7 +371,7 @@
  },
  "polycopy": {
   "summary": {
-   "updated": "2026-12-04T01:58:48",
+   "updated": "2026-12-04T02:25:08",
    "cash": -0.08,
    "trades": 65,
    "open": 13,
@@ -381,7 +381,7 @@
    "realized_pnl": -39.2799,
    "open_cost": 60.8001,
    "avg_slippage_vs_leader": 0.0057,
-   "skips": 32759,
+   "skips": 32769,
    "fee_note": "taker fee = base_fee_bps/1e4*min(p,1-p)*shares, base_fee from clob /fee-rate per token (assumption)"
   },
   "events": [
@@ -524,7 +524,7 @@
  },
  "btc_ladder": {
   "summary": {
-   "updated": "2026-12-04T01:53:17-05:00",
+   "updated": "2026-12-04T02:23:35-05:00",
    "name": "BTC Ladder (live)",
    "mode": "LIVE",
    "pairs": 34,
@@ -535,7 +535,7 @@
    "wins": 1,
    "losses": 1,
    "realized_pnl": -2.963,
-   "unrealized_pnl": 670.3538,
+   "unrealized_pnl": 756.2087,
    "paper_cash": 777.037,
    "live_caps": {
     "per_trade": 3.0,
@@ -566,63 +566,53 @@
     "both_open": false
    },
    {
-    "horizon": "year-2026",
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 50000,
+    "intl_yes": 0.84,
+    "us_yes": 0.77,
+    "gap_points": 7.0,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
     "kind": "dip",
     "strike": 45000,
-    "intl_yes": 0.3935,
-    "us_yes": 0.44,
-    "gap_points": 4.65,
-    "cheaper": "intl",
+    "intl_yes": 0.49,
+    "us_yes": 0.45,
+    "gap_points": 4.0,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 42500,
+    "intl_yes": 0.375,
+    "us_yes": 0.34,
+    "gap_points": 3.5,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 47500,
+    "intl_yes": 0.665,
+    "us_yes": 0.63,
+    "gap_points": 3.5,
+    "cheaper": "us",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "dip",
     "strike": 37500,
-    "intl_yes": 0.19,
-    "us_yes": 0.15,
-    "gap_points": 4.0,
+    "intl_yes": 0.233,
+    "us_yes": 0.2,
+    "gap_points": 3.3,
     "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "year-2026",
-    "kind": "dip",
-    "strike": 50000,
-    "intl_yes": 0.7835,
-    "us_yes": 0.75,
-    "gap_points": 3.35,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 50000,
-    "intl_yes": 0.8,
-    "us_yes": 0.77,
-    "gap_points": 3.0,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 40000,
-    "intl_yes": 0.259,
-    "us_yes": 0.23,
-    "gap_points": 2.9,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "year-2026",
-    "kind": "dip",
-    "strike": 40000,
-    "intl_yes": 0.2345,
-    "us_yes": 0.26,
-    "gap_points": 2.55,
-    "cheaper": "intl",
     "both_open": true
    },
    {
@@ -639,19 +629,29 @@
     "horizon": "dec-2026",
     "kind": "reach",
     "strike": 77500,
-    "intl_yes": 0.0315,
+    "intl_yes": 0.035,
     "us_yes": 0.01,
-    "gap_points": 2.15,
+    "gap_points": 2.5,
     "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "dip",
+    "strike": 45000,
+    "intl_yes": 0.4585,
+    "us_yes": 0.48,
+    "gap_points": 2.15,
+    "cheaper": "intl",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "dip",
-    "strike": 42500,
-    "intl_yes": 0.335,
-    "us_yes": 0.32,
-    "gap_points": 1.5,
+    "strike": 40000,
+    "intl_yes": 0.2905,
+    "us_yes": 0.27,
+    "gap_points": 2.05,
     "cheaper": "us",
     "both_open": true
    },
@@ -668,30 +668,20 @@
    {
     "horizon": "dec-2026",
     "kind": "reach",
-    "strike": 70000,
-    "intl_yes": 0.075,
-    "us_yes": 0.09,
-    "gap_points": 1.5,
-    "cheaper": "intl",
+    "strike": 82500,
+    "intl_yes": 0.023,
+    "us_yes": 0.01,
+    "gap_points": 1.3,
+    "cheaper": "us",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "reach",
-    "strike": 72500,
-    "intl_yes": 0.055,
-    "us_yes": 0.07,
-    "gap_points": 1.5,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 47500,
-    "intl_yes": 0.61,
-    "us_yes": 0.6,
-    "gap_points": 1.0,
+    "strike": 80000,
+    "intl_yes": 0.0285,
+    "us_yes": 0.02,
+    "gap_points": 0.85,
     "cheaper": "us",
     "both_open": true
    },
@@ -716,12 +706,22 @@
     "both_open": true
    },
    {
+    "horizon": "year-2026",
+    "kind": "dip",
+    "strike": 40000,
+    "intl_yes": 0.268,
+    "us_yes": 0.26,
+    "gap_points": 0.8,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
     "horizon": "dec-2026",
     "kind": "reach",
-    "strike": 82500,
-    "intl_yes": 0.018,
-    "us_yes": 0.01,
-    "gap_points": 0.8,
+    "strike": 75000,
+    "intl_yes": 0.047,
+    "us_yes": 0.04,
+    "gap_points": 0.7,
     "cheaper": "us",
     "both_open": true
    },
@@ -738,6 +738,26 @@
    {
     "horizon": "year-2026",
     "kind": "reach",
+    "strike": 150000,
+    "intl_yes": 0.004,
+    "us_yes": 0.01,
+    "gap_points": 0.6,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "dip",
+    "strike": 50000,
+    "intl_yes": 0.8255,
+    "us_yes": 0.82,
+    "gap_points": 0.55,
+    "cheaper": "us",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "reach",
     "strike": 130000,
     "intl_yes": 0.0045,
     "us_yes": 0.01,
@@ -746,21 +766,11 @@
     "both_open": true
    },
    {
-    "horizon": "year-2026",
-    "kind": "reach",
-    "strike": 150000,
-    "intl_yes": 0.0045,
-    "us_yes": 0.01,
-    "gap_points": 0.55,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
     "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 45000,
-    "intl_yes": 0.435,
-    "us_yes": 0.44,
+    "kind": "reach",
+    "strike": 70000,
+    "intl_yes": 0.085,
+    "us_yes": 0.09,
     "gap_points": 0.5,
     "cheaper": "intl",
     "both_open": true
@@ -768,11 +778,11 @@
    {
     "horizon": "dec-2026",
     "kind": "reach",
-    "strike": 80000,
-    "intl_yes": 0.0245,
-    "us_yes": 0.02,
-    "gap_points": 0.45,
-    "cheaper": "us",
+    "strike": 72500,
+    "intl_yes": 0.065,
+    "us_yes": 0.07,
+    "gap_points": 0.5,
+    "cheaper": "intl",
     "both_open": true
    },
    {
@@ -799,18 +809,8 @@
     "horizon": "year-2026",
     "kind": "reach",
     "strike": 100000,
-    "intl_yes": 0.011,
+    "intl_yes": 0.0095,
     "us_yes": 0.01,
-    "gap_points": 0.1,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "reach",
-    "strike": 75000,
-    "intl_yes": 0.0395,
-    "us_yes": 0.04,
     "gap_points": 0.05,
     "cheaper": "intl",
     "both_open": true
@@ -905,8 +905,8 @@
     "strike": 50000,
     "gap_at_open": 31.45,
     "opened_at": "2026-11-24T06:47:33-05:00",
-    "u_pnl": 358.2532,
-    "mtm": 378.2532,
+    "u_pnl": 392.6221,
+    "mtm": 412.6221,
     "mode": "PAPER",
     "legs": [
      {
@@ -967,8 +967,8 @@
     "strike": 40000,
     "gap_at_open": 43.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 29.4188,
-    "mtm": 49.4188,
+    "u_pnl": 28.0043,
+    "mtm": 48.0043,
     "mode": "PAPER",
     "legs": [
      {
@@ -998,8 +998,8 @@
     "strike": 42500,
     "gap_at_open": 40.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 25.3,
-    "mtm": 45.3,
+    "u_pnl": 26.5,
+    "mtm": 46.5,
     "mode": "PAPER",
     "legs": [
      {
@@ -1029,8 +1029,8 @@
     "strike": 45000,
     "gap_at_open": 46.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 101.3,
-    "mtm": 121.3,
+    "u_pnl": 102.7,
+    "mtm": 122.7,
     "mode": "PAPER",
     "legs": [
      {
@@ -1060,8 +1060,8 @@
     "strike": 77500,
     "gap_at_open": 47.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 2.7033,
-    "mtm": 22.7033,
+    "u_pnl": 2.6333,
+    "mtm": 22.6333,
     "mode": "PAPER",
     "legs": [
      {
@@ -1091,8 +1091,8 @@
     "strike": 80000,
     "gap_at_open": 39.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 1.3282,
-    "mtm": 21.3282,
+    "u_pnl": 1.2482,
+    "mtm": 21.2482,
     "mode": "PAPER",
     "legs": [
      {
@@ -1122,8 +1122,8 @@
     "strike": 82500,
     "gap_at_open": 42.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 0.89,
-    "mtm": 20.89,
+    "u_pnl": 0.79,
+    "mtm": 20.79,
     "mode": "PAPER",
     "legs": [
      {
@@ -1153,8 +1153,8 @@
     "strike": 37500,
     "gap_at_open": 15.95,
     "opened_at": "2026-12-03T04:56:43-05:00",
-    "u_pnl": 139.7531,
-    "mtm": 159.7531,
+    "u_pnl": 189.2354,
+    "mtm": 209.2354,
     "mode": "PAPER",
     "legs": [
      {
@@ -1184,8 +1184,8 @@
     "strike": 50000,
     "gap_at_open": 21.5,
     "opened_at": "2026-12-03T04:56:43-05:00",
-    "u_pnl": 2.3707,
-    "mtm": 22.3707,
+    "u_pnl": 0.9162,
+    "mtm": 20.9162,
     "mode": "PAPER",
     "legs": [
      {
@@ -1215,8 +1215,8 @@
     "strike": 45000,
     "gap_at_open": 15.35,
     "opened_at": "2026-12-03T11:00:47-05:00",
-    "u_pnl": 7.8057,
-    "mtm": 27.8057,
+    "u_pnl": 10.3284,
+    "mtm": 30.3284,
     "mode": "PAPER",
     "legs": [
      {
@@ -1472,16 +1472,16 @@
  },
  "btc_longshort": {
   "summary": {
-   "updated": "2026-12-04T01:54:24-05:00",
+   "updated": "2026-12-04T02:21:18-05:00",
    "name": "BTC Long/Short (live)",
    "mode": "LIVE",
    "signal": "SHORT",
-   "btc_px": 51548.37,
+   "btc_px": 51040.89,
    "etf_date": "03 Dec 2026",
    "etf_total_m": -715.6,
    "etf_positive": false,
    "reasons": [
-    "BTC 51548.37 stayed below $58,700 for 1h+ (1h high 52564.63)"
+    "BTC 51040.89 stayed below $58,700 for 1h+ (1h high 52564.63)"
    ],
    "open": 0,
    "working": 0,
@@ -1501,18 +1501,18 @@
    "live_ready": true,
    "live_blockers": [],
    "scorecard_due": "2026-12-01",
-   "markets_scanned": 134
+   "markets_scanned": 155
   },
   "signal": {
    "state": "SHORT",
    "reasons": [
-    "BTC 51548.37 stayed below $58,700 for 1h+ (1h high 52564.63)"
+    "BTC 51040.89 stayed below $58,700 for 1h+ (1h high 52564.63)"
    ],
    "details": {
-    "price": 51548.37,
+    "price": 51040.89,
     "held_4h_above_60k": false,
     "below_58700_1h": true,
-    "min_low_4h": 51281.64,
+    "min_low_4h": 50907.75,
     "max_high_1h": 52564.63,
     "candles_4h": 48,
     "candles_1h": 12,
@@ -1529,7 +1529,7 @@
    "btc": {
     "ok": true,
     "source": "coinbase",
-    "price": 51548.37
+    "price": 51040.89
    }
   },
   "positions": [],
@@ -1538,136 +1538,136 @@
   "events": [
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:24-05:00",
+    "ts": "2026-12-04T02:21:18-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-dip-to-0pt0260-november-30-december-6-2026",
     "title": "Will ETH/BTC dip to 0.0260 November 30-December 6?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:24-05:00",
+    "ts": "2026-12-04T02:21:18-05:00",
     "why": "no_book",
     "slug": "will-ethbtc-dip-to-0pt0265-november-30-december-6-2026",
     "title": "Will ETH/BTC dip to 0.0265 November 30-December 6?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:24-05:00",
+    "ts": "2026-12-04T02:21:18-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-dip-to-0pt0270-november-30-december-6-2026",
     "title": "Will ETH/BTC dip to 0.0270 November 30-December 6?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:24-05:00",
+    "ts": "2026-12-04T02:21:17-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-dip-to-0pt0275-november-30-december-6-2026",
     "title": "Will ETH/BTC dip to 0.0275 November 30-December 6?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:23-05:00",
-    "why": "wide_spread",
-    "slug": "will-bitcoin-dip-to-44k-on-december-4-2026",
-    "title": "Will Bitcoin dip to $44,000 on December 4?"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2026-12-04T01:54:23-05:00",
-    "why": "wide_spread",
-    "slug": "will-bitcoin-dip-to-45k-on-december-4-2026",
-    "title": "Will Bitcoin dip to $45,000 on December 4?"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2026-12-04T01:54:23-05:00",
+    "ts": "2026-12-04T02:21:16-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-dip-to-50k-on-december-4-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:23-05:00",
-    "why": "min_size_exceeds_cap",
-    "slug": "will-bitcoin-dip-to-51k-on-december-4-2026"
+    "ts": "2026-12-04T02:21:16-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-dip-to-51k-on-december-4-2026",
+    "title": "Will Bitcoin dip to $51,000 on December 4?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:22-05:00",
-    "why": "wide_spread",
-    "slug": "will-bitcoin-reach-53k-on-december-4-2026",
-    "title": "Will Bitcoin reach $53,000 on December 4?"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2026-12-04T01:54:22-05:00",
+    "ts": "2026-12-04T02:21:16-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-55k-on-december-4-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:22-05:00",
+    "ts": "2026-12-04T02:21:16-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-56k-on-december-4-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:22-05:00",
-    "why": "extreme_price",
-    "slug": "will-bitcoin-reach-57k-on-december-4-2026",
-    "title": "Will Bitcoin reach $57,000 on December 4?"
+    "ts": "2026-12-04T02:21:16-05:00",
+    "why": "min_size_exceeds_cap",
+    "slug": "will-bitcoin-reach-57k-on-december-4-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:22-05:00",
+    "ts": "2026-12-04T02:21:16-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-58k-on-december-4-2026",
     "title": "Will Bitcoin reach $58,000 on December 4?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:22-05:00",
+    "ts": "2026-12-04T02:21:15-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-59k-on-december-4-2026",
     "title": "Will Bitcoin reach $59,000 on December 4?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:21-05:00",
+    "ts": "2026-12-04T02:21:15-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-58k-november-30-december-6-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:21-05:00",
+    "ts": "2026-12-04T02:21:15-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-56k-november-30-december-6-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:21-05:00",
+    "ts": "2026-12-04T02:21:15-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-60k-november-30-december-6-2026-from-december-2",
     "title": "Will Bitcoin reach $60,000 November 30-December 6?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:21-05:00",
+    "ts": "2026-12-04T02:21:14-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-dip-to-50k-november-30-december-6-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:20-05:00",
+    "ts": "2026-12-04T02:21:14-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-62k-november-30-december-6-2026",
     "title": "Will Bitcoin reach $62,000 November 30-December 6?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-04T01:54:20-05:00",
+    "ts": "2026-12-04T02:21:14-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-64k-november-30-december-6-2026",
     "title": "Will Bitcoin reach $64,000 November 30-December 6?"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2026-12-04T02:21:14-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-reach-66k-november-30-december-6-2026",
+    "title": "Will Bitcoin reach $66,000 November 30-December 6?"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2026-12-04T02:21:14-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-reach-68k-november-30-december-6-2026",
+    "title": "Will Bitcoin reach $68,000 November 30-December 6?"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2026-12-04T02:21:14-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-reach-70k-november-30-december-6-2026",
+    "title": "Will Bitcoin reach $70,000 November 30-December 6?"
    }
   ],
   "live": {
