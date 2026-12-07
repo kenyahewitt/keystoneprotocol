@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T16:54:38.613479+00:00",
+ "generated": "2026-12-07T17:23:27.402933+00:00",
  "note": "Public, read-only agent telemetry. Paper page never trades real funds.",
  "sol_sniper": {
   "closed_trades": 443,
@@ -371,20 +371,38 @@
  },
  "polycopy": {
   "summary": {
-   "updated": "2026-12-07T11:54:10",
+   "updated": "2026-12-07T12:23:09",
    "cash": 9.956,
    "trades": 75,
-   "open": 12,
-   "resolved_or_exited": 63,
+   "open": 10,
+   "resolved_or_exited": 65,
    "wins": 36,
-   "losses": 27,
-   "realized_pnl": -43.5457,
-   "open_cost": 46.4982,
+   "losses": 29,
+   "realized_pnl": -47.9457,
+   "open_cost": 42.0982,
    "avg_slippage_vs_leader": 0.0076,
    "skips": 34670,
    "fee_note": "taker fee = base_fee_bps/1e4*min(p,1-p)*shares, base_fee from clob /fee-rate per token (assumption)"
   },
   "events": [
+   {
+    "ev": "resolved",
+    "ts": "2026-12-07T12:17:37",
+    "side": null,
+    "title": "Will the price of Bitcoin be less than $50,000 on December 7?",
+    "outcome": "No",
+    "px": null,
+    "size": null
+   },
+   {
+    "ev": "resolved",
+    "ts": "2026-12-07T12:12:35",
+    "side": null,
+    "title": "Will the price of Bitcoin be above $50,000 on December 7?",
+    "outcome": "Yes",
+    "px": null,
+    "size": null
+   },
    {
     "ev": "resolved",
     "ts": "2026-12-07T04:24:50",
@@ -501,30 +519,12 @@
     "outcome": "Yes",
     "px": null,
     "size": null
-   },
-   {
-    "ev": "paper_buy",
-    "ts": "2026-12-05T10:40:11",
-    "side": null,
-    "title": "Will the price of Ethereum be less than $1,200 on December 5?",
-    "outcome": "No",
-    "px": null,
-    "size": null
-   },
-   {
-    "ev": "resolved",
-    "ts": "2026-12-05T10:38:11",
-    "side": null,
-    "title": "Will the Republican Party candidate win the 2026 IN-06 House election by 40%-45%?",
-    "outcome": "No",
-    "px": null,
-    "size": null
    }
   ]
  },
  "btc_ladder": {
   "summary": {
-   "updated": "2026-12-07T11:54:05-05:00",
+   "updated": "2026-12-07T12:18:22-05:00",
    "name": "BTC Ladder (live)",
    "mode": "LIVE",
    "pairs": 36,
@@ -535,7 +535,7 @@
    "wins": 5,
    "losses": 2,
    "realized_pnl": 815.071,
-   "unrealized_pnl": 320.8046,
+   "unrealized_pnl": 320.8868,
    "paper_cash": 1695.071,
    "live_caps": {
     "per_trade": 3.0,
@@ -569,9 +569,9 @@
     "horizon": "year-2026",
     "kind": "dip",
     "strike": 40000,
-    "intl_yes": 0.3995,
+    "intl_yes": 0.408,
     "us_yes": 0.37,
-    "gap_points": 2.95,
+    "gap_points": 3.8,
     "cheaper": "us",
     "both_open": true
    },
@@ -579,9 +579,9 @@
     "horizon": "dec-2026",
     "kind": "dip",
     "strike": 35000,
-    "intl_yes": 0.205,
+    "intl_yes": 0.215,
     "us_yes": 0.18,
-    "gap_points": 2.5,
+    "gap_points": 3.5,
     "cheaper": "us",
     "both_open": true
    },
@@ -597,32 +597,32 @@
    },
    {
     "horizon": "dec-2026",
-    "kind": "reach",
-    "strike": 67500,
-    "intl_yes": 0.045,
-    "us_yes": 0.07,
-    "gap_points": 2.5,
-    "cheaper": "intl",
+    "kind": "dip",
+    "strike": 40000,
+    "intl_yes": 0.422,
+    "us_yes": 0.4,
+    "gap_points": 2.2,
+    "cheaper": "us",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "reach",
     "strike": 75000,
-    "intl_yes": 0.019,
+    "intl_yes": 0.0185,
     "us_yes": 0.04,
-    "gap_points": 2.1,
+    "gap_points": 2.15,
     "cheaper": "intl",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 40000,
-    "intl_yes": 0.4195,
-    "us_yes": 0.4,
-    "gap_points": 1.95,
-    "cheaper": "us",
+    "kind": "reach",
+    "strike": 67500,
+    "intl_yes": 0.05,
+    "us_yes": 0.07,
+    "gap_points": 2.0,
+    "cheaper": "intl",
     "both_open": true
    },
    {
@@ -653,16 +653,6 @@
     "us_yes": 0.03,
     "gap_points": 1.25,
     "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 37500,
-    "intl_yes": 0.2985,
-    "us_yes": 0.29,
-    "gap_points": 0.85,
-    "cheaper": "us",
     "both_open": true
    },
    {
@@ -713,6 +703,16 @@
     "us_yes": 0.01,
     "gap_points": 0.75,
     "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 37500,
+    "intl_yes": 0.297,
+    "us_yes": 0.29,
+    "gap_points": 0.7,
+    "cheaper": "us",
     "both_open": true
    },
    {
@@ -956,8 +956,8 @@
     "strike": 40000,
     "gap_at_open": 43.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 24.0898,
-    "mtm": 44.0898,
+    "u_pnl": 24.1539,
+    "mtm": 44.1539,
     "mode": "PAPER",
     "legs": [
      {
@@ -1080,8 +1080,8 @@
     "strike": 37500,
     "gap_at_open": 15.95,
     "opened_at": "2026-12-03T04:56:43-05:00",
-    "u_pnl": 278.4467,
-    "mtm": 298.4467,
+    "u_pnl": 278.4648,
+    "mtm": 298.4648,
     "mode": "PAPER",
     "legs": [
      {
@@ -1378,16 +1378,16 @@
  },
  "btc_longshort": {
   "summary": {
-   "updated": "2026-12-07T11:53:49-05:00",
+   "updated": "2026-12-07T12:20:46-05:00",
    "name": "BTC Long/Short (live)",
    "mode": "LIVE",
    "signal": "SHORT",
-   "btc_px": 47502.15,
+   "btc_px": 47406.4,
    "etf_date": "07 Dec 2026",
    "etf_total_m": 0.0,
    "etf_positive": false,
    "reasons": [
-    "BTC 47502.15 stayed below $58,700 for 1h+ (1h high 48081.00)"
+    "BTC 47406.40 stayed below $58,700 for 1h+ (1h high 47728.86)"
    ],
    "open": 0,
    "working": 0,
@@ -1407,19 +1407,19 @@
    "live_ready": true,
    "live_blockers": [],
    "scorecard_due": "2026-12-01",
-   "markets_scanned": 126
+   "markets_scanned": 158
   },
   "signal": {
    "state": "SHORT",
    "reasons": [
-    "BTC 47502.15 stayed below $58,700 for 1h+ (1h high 48081.00)"
+    "BTC 47406.40 stayed below $58,700 for 1h+ (1h high 47728.86)"
    ],
    "details": {
-    "price": 47502.15,
+    "price": 47406.4,
     "held_4h_above_60k": false,
     "below_58700_1h": true,
     "min_low_4h": 46048.81,
-    "max_high_1h": 48081.0,
+    "max_high_1h": 47728.86,
     "candles_4h": 48,
     "candles_1h": 12,
     "btc_source": "coinbase"
@@ -1435,7 +1435,7 @@
    "btc": {
     "ok": true,
     "source": "coinbase",
-    "price": 47502.15
+    "price": 47406.4
    }
   },
   "positions": [],
@@ -1444,139 +1444,139 @@
   "events": [
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:48-05:00",
+    "ts": "2026-12-07T12:20:45-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-dip-to-0pt0295-december-7-13-2026",
     "title": "Will ETH/BTC dip to 0.0295 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:48-05:00",
+    "ts": "2026-12-07T12:20:45-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-dip-to-0pt0300-december-7-13-2026",
     "title": "Will ETH/BTC dip to 0.0300 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:48-05:00",
-    "why": "no_book",
-    "slug": "will-ethbtc-dip-to-0pt0305-december-7-13-2026",
-    "title": "Will ETH/BTC dip to 0.0305 December 7-13?"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2026-12-07T11:53:48-05:00",
+    "ts": "2026-12-07T12:20:45-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-reach-0pt0315-december-7-13-2026",
     "title": "Will ETH/BTC reach 0.0315 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:48-05:00",
+    "ts": "2026-12-07T12:20:45-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-reach-0pt0325-december-7-13-2026",
     "title": "Will ETH/BTC reach 0.0325 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:48-05:00",
+    "ts": "2026-12-07T12:20:45-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-reach-0pt0335-december-7-13-2026",
     "title": "Will ETH/BTC reach 0.0335 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:47-05:00",
+    "ts": "2026-12-07T12:20:45-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-reach-0pt0355-december-7-13-2026",
     "title": "Will ETH/BTC reach 0.0355 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:47-05:00",
+    "ts": "2026-12-07T12:20:44-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-34k-december-7-13-2026",
     "title": "Will Bitcoin dip to $34,000 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:47-05:00",
+    "ts": "2026-12-07T12:20:44-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-36k-december-7-13-2026",
     "title": "Will Bitcoin dip to $36,000 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:46-05:00",
+    "ts": "2026-12-07T12:20:44-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-dip-to-46k-december-7-13-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:46-05:00",
+    "ts": "2026-12-07T12:20:43-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-52k-december-7-13-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:46-05:00",
+    "ts": "2026-12-07T12:20:43-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-54k-december-7-13-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:46-05:00",
+    "ts": "2026-12-07T12:20:43-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-56k-december-7-13-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:46-05:00",
+    "ts": "2026-12-07T12:20:43-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-58k-december-7-13-2026",
     "title": "Will Bitcoin reach $58,000 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:46-05:00",
+    "ts": "2026-12-07T12:20:43-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-60k-december-7-13-2026",
     "title": "Will Bitcoin reach $60,000 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:45-05:00",
+    "ts": "2026-12-07T12:20:43-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-62k-december-7-13-2026",
     "title": "Will Bitcoin reach $62,000 December 7-13?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:45-05:00",
+    "ts": "2026-12-07T12:20:42-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-40k-on-december-7-2026",
     "title": "Will Bitcoin dip to $40,000 on December 7?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:45-05:00",
+    "ts": "2026-12-07T12:20:42-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-41k-on-december-7-2026",
     "title": "Will Bitcoin dip to $41,000 on December 7?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:45-05:00",
+    "ts": "2026-12-07T12:20:42-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-42k-on-december-7-2026",
     "title": "Will Bitcoin dip to $42,000 on December 7?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-07T11:53:45-05:00",
+    "ts": "2026-12-07T12:20:42-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-43k-on-december-7-2026",
     "title": "Will Bitcoin dip to $43,000 on December 7?"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2026-12-07T12:20:42-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-dip-to-44k-on-december-7-2026",
+    "title": "Will Bitcoin dip to $44,000 on December 7?"
    }
   ],
   "live": {
