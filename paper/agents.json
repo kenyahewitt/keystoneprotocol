@@ -1,15 +1,75 @@
 {
- "generated": "2026-12-18T07:28:24.785416+00:00",
+ "generated": "2026-12-24T17:32:20.037157+00:00",
  "note": "Public, read-only agent telemetry. Paper page never trades real funds.",
  "sol_sniper": {
-  "closed_trades": 446,
-  "wins": 172,
-  "win_rate": 0.3857,
-  "net_sol": -0.3017,
+  "closed_trades": 449,
+  "wins": 174,
+  "win_rate": 0.3875,
+  "net_sol": -0.2936,
   "net_sol_24h": 0.0,
   "closed_24h": 0,
   "open_positions": [],
   "recent": [
+   {
+    "time": "2026-12-20T12:36:01.600144+00:00",
+    "symbol": "4eJtse",
+    "mint": "4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump",
+    "side": "sell",
+    "reason": "BE_LOCK_STOP",
+    "source": "sniper",
+    "pnl_pct": 2.71,
+    "net_sol": 0.00174
+   },
+   {
+    "time": "2026-12-20T12:33:14.780028+00:00",
+    "symbol": "4eJtse",
+    "mint": "4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump",
+    "side": "buy",
+    "reason": "SNIPE",
+    "source": "sniper",
+    "pnl_pct": null,
+    "net_sol": null
+   },
+   {
+    "time": "2026-12-20T04:58:02.205008+00:00",
+    "symbol": "9f9vSV",
+    "mint": "9f9vSV5U2yXmJJFuYBM46jqCKMBpcMgmmMLhkfAUpump",
+    "side": "sell",
+    "reason": "NB_STOP10",
+    "source": "polly",
+    "pnl_pct": -10.35,
+    "net_sol": -0.00687
+   },
+   {
+    "time": "2026-12-20T04:57:03.413470+00:00",
+    "symbol": "9f9vSV",
+    "mint": "9f9vSV5U2yXmJJFuYBM46jqCKMBpcMgmmMLhkfAUpump",
+    "side": "buy",
+    "reason": "SNIPE",
+    "source": "polly",
+    "pnl_pct": null,
+    "net_sol": null
+   },
+   {
+    "time": "2026-12-18T21:00:42.485551+00:00",
+    "symbol": "iXvfZq",
+    "mint": "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump",
+    "side": "sell",
+    "reason": "NB_TP2",
+    "source": "sniper",
+    "pnl_pct": 21.38,
+    "net_sol": 0.01321
+   },
+   {
+    "time": "2026-12-18T20:59:42.623569+00:00",
+    "symbol": "iXvfZq",
+    "mint": "iXvfZqbUFh4T2zsb3ht5zVByXpLVEVaMszQzosqpump",
+    "side": "buy",
+    "reason": "SNIPE",
+    "source": "sniper",
+    "pnl_pct": null,
+    "net_sol": null
+   },
    {
     "time": "2026-12-16T17:12:12.521057+00:00",
     "symbol": "oBt1ZW",
@@ -149,66 +209,6 @@
     "source": "sniper",
     "pnl_pct": null,
     "net_sol": null
-   },
-   {
-    "time": "2026-11-27T02:17:03.064459+00:00",
-    "symbol": "6StXSU",
-    "mint": "6StXSU7RvsbuwNG2gPw7nmu2UTVM3ZD2aewHA7fMpump",
-    "side": "sell",
-    "reason": "NB_STOP10",
-    "source": "sniper",
-    "pnl_pct": -13.35,
-    "net_sol": -0.00853
-   },
-   {
-    "time": "2026-11-27T02:15:37.693146+00:00",
-    "symbol": "6StXSU",
-    "mint": "6StXSU7RvsbuwNG2gPw7nmu2UTVM3ZD2aewHA7fMpump",
-    "side": "buy",
-    "reason": "SNIPE",
-    "source": "sniper",
-    "pnl_pct": null,
-    "net_sol": null
-   },
-   {
-    "time": "2026-11-27T00:52:12.139607+00:00",
-    "symbol": "CS8vS3",
-    "mint": "CS8vS3n7Ptc4NBGwt62LxxAeW7gpPigHVYhmKcS7pump",
-    "side": "sell",
-    "reason": "NB_STOP10",
-    "source": "sniper",
-    "pnl_pct": -11.62,
-    "net_sol": -0.00774
-   },
-   {
-    "time": "2026-11-27T00:51:55.372936+00:00",
-    "symbol": "CS8vS3",
-    "mint": "CS8vS3n7Ptc4NBGwt62LxxAeW7gpPigHVYhmKcS7pump",
-    "side": "buy",
-    "reason": "SNIPE",
-    "source": "sniper",
-    "pnl_pct": null,
-    "net_sol": null
-   },
-   {
-    "time": "2026-11-26T11:37:04.788926+00:00",
-    "symbol": "FokVFH",
-    "mint": "FokVFH6mDsazoKbtnUaA2FRMsRbDSwZhNfn17Fdvpump",
-    "side": "sell",
-    "reason": "BE_LOCK_STOP",
-    "source": "sniper",
-    "pnl_pct": -0.36,
-    "net_sol": -0.00024
-   },
-   {
-    "time": "2026-11-26T11:35:22.860572+00:00",
-    "symbol": "FokVFH",
-    "mint": "FokVFH6mDsazoKbtnUaA2FRMsRbDSwZhNfn17Fdvpump",
-    "side": "buy",
-    "reason": "SNIPE",
-    "source": "sniper",
-    "pnl_pct": null,
-    "net_sol": null
    }
   ]
  },
@@ -218,8 +218,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "Ck9GN2",
-    "mint": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
+    "symbol": "BempRe",
+    "mint": "BempRejQAcQPzpn9KwNAsEaVuaBMg2YjU64aHKyWpump",
     "confidence": null,
     "reason": null
    },
@@ -227,8 +227,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "41HXaK",
-    "mint": "41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump",
+    "symbol": "7tErra",
+    "mint": "7tErrampGFAKEFUQBxXZPAXxxzGR3PpSu8RvmM18j9c3",
     "confidence": null,
     "reason": null
    },
@@ -236,8 +236,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "46BuLg",
-    "mint": "46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump",
+    "symbol": "HHZ7Mq",
+    "mint": "HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump",
     "confidence": null,
     "reason": null
    },
@@ -245,8 +245,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "Eo2ch7",
-    "mint": "Eo2ch7ouxzMomvtXaZwkRutq5x4PwzNREPiChQLgpump",
+    "symbol": "6vwVz5",
+    "mint": "6vwVz5KAsyj4Ce5veKbzQ6Y5gEgULZb2VV7TNNPRETCH",
     "confidence": null,
     "reason": null
    },
@@ -254,8 +254,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "AJrzaZ",
-    "mint": "AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump",
+    "symbol": "HcjxFg",
+    "mint": "HcjxFgRTW6qZhUgsMinmSor84i62nFLkeX3swgLWpump",
     "confidence": null,
     "reason": null
    },
@@ -263,8 +263,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "2FW6N6",
-    "mint": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
+    "symbol": "5gXkGQ",
+    "mint": "5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump",
     "confidence": null,
     "reason": null
    },
@@ -272,8 +272,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "FTNkak",
-    "mint": "FTNkakEeBorWKvn4BsNYqKryPwCg8xNTGm7GG2cQpump",
+    "symbol": "BHpznM",
+    "mint": "BHpznM3keSTmC7KvQCRxYGhVMqV7NXcBfriMWouuARNx",
     "confidence": null,
     "reason": null
    },
@@ -281,8 +281,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "9HsH1q",
-    "mint": "9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump",
+    "symbol": "25Yvoq",
+    "mint": "25YvoqZBwCrHc93mac7RjRJW8NJ8W23PGCFaHiGTpump",
     "confidence": null,
     "reason": null
    },
@@ -290,8 +290,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "Ap6AzK",
-    "mint": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
+    "symbol": "GRINCH",
+    "mint": "6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump",
     "confidence": null,
     "reason": null
    },
@@ -299,8 +299,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "5RLfuX",
-    "mint": "5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge",
+    "symbol": "20267",
+    "mint": "H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump",
     "confidence": null,
     "reason": null
    },
@@ -308,8 +308,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "Dtq69s",
-    "mint": "Dtq69sS8jH66NotpbwaGvFQpSG1qtCMG6QpBrC4Jpump",
+    "symbol": "ZECT",
+    "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
     "confidence": null,
     "reason": null
    },
@@ -317,8 +317,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "Hhaa2v",
-    "mint": "Hhaa2v793tr5kkzoSe9LwMX6V7XA7PHDwYDoW4Nypump",
+    "symbol": "KEKIUS",
+    "mint": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
     "confidence": null,
     "reason": null
    },
@@ -326,8 +326,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "3ZcmjF",
-    "mint": "3ZcmjFFFCCa9FUDgaN4t4YZZVHKYsZ5yyrw7c24Qpump",
+    "symbol": "3MhBg1",
+    "mint": "3MhBg1tsXjjwWgYLhQvYxfNS43QKm4wpfe2wPFxpXMAS",
     "confidence": null,
     "reason": null
    },
@@ -335,8 +335,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "77HtTV",
-    "mint": "77HtTVbUhR3PsH38EXG7U1ZZjAYFuph8k6z3BBBspump",
+    "symbol": "8jWkgj",
+    "mint": "8jWkgjDgLDiikf6yMQbrBEZHFvT5BsnqvGgpJSm9Bdbz",
     "confidence": null,
     "reason": null
    },
@@ -344,8 +344,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "ByMS9y",
-    "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+    "symbol": "H4RiX1",
+    "mint": "H4RiX1QqAutg7ioZDtcXPvKm93QKxKsa2awBh3gKpump",
     "confidence": null,
     "reason": null
    }
@@ -371,151 +371,151 @@
  },
  "polycopy": {
   "summary": {
-   "updated": "2026-12-18T02:27:58",
-   "cash": -0.1007,
-   "trades": 93,
-   "open": 10,
-   "resolved_or_exited": 83,
-   "wins": 46,
-   "losses": 37,
-   "realized_pnl": -59.5556,
-   "open_cost": 40.5451,
-   "avg_slippage_vs_leader": 0.0048,
-   "skips": 39739,
+   "updated": "2026-12-24T12:32:01",
+   "cash": -0.0089,
+   "trades": 105,
+   "open": 9,
+   "resolved_or_exited": 96,
+   "wins": 51,
+   "losses": 45,
+   "realized_pnl": -62.5349,
+   "open_cost": 37.474,
+   "avg_slippage_vs_leader": 0.0047,
+   "skips": 47539,
    "fee_note": "taker fee = base_fee_bps/1e4*min(p,1-p)*shares, base_fee from clob /fee-rate per token (assumption)"
   },
   "events": [
    {
-    "ev": "paper_buy",
-    "ts": "2026-12-18T00:50:16",
+    "ev": "resolved",
+    "ts": "2026-12-23T12:19:59",
     "side": null,
-    "title": "Will the highest temperature in Singapore be 32\u00b0C on December 18?",
-    "outcome": "No",
+    "title": "Will the price of Ethereum be between $1,700 and $1,800 on December 23?",
+    "outcome": "Yes",
     "px": null,
     "size": null
    },
    {
     "ev": "paper_buy",
-    "ts": "2026-12-18T00:45:11",
+    "ts": "2026-12-22T20:12:36",
     "side": null,
-    "title": "Will the highest temperature in Moscow be 2\u00b0C on December 18?",
-    "outcome": "No",
+    "title": "Will the price of Ethereum be between $1,700 and $1,800 on December 23?",
+    "outcome": "Yes",
     "px": null,
     "size": null
    },
    {
     "ev": "paper_buy",
-    "ts": "2026-12-18T00:45:09",
+    "ts": "2026-12-22T19:52:01",
     "side": null,
-    "title": "Will the highest temperature in Singapore be 34\u00b0C on December 18?",
+    "title": "Will Islam Makhachev fight Sean Brady next?",
     "outcome": "No",
     "px": null,
     "size": null
    },
    {
     "ev": "resolved",
-    "ts": "2026-12-18T00:44:30",
+    "ts": "2026-12-22T19:49:26",
     "side": null,
-    "title": "No change in Bank of Mexico\u2019s interest rates after December 2026 meeting?",
+    "title": "Will the highest temperature in London be 8\u00b0C on December 22?",
     "outcome": "No",
     "px": null,
     "size": null
    },
    {
     "ev": "resolved",
-    "ts": "2026-12-18T00:44:29",
+    "ts": "2026-12-21T21:13:10",
     "side": null,
-    "title": "Will the highest temperature in Panama City be 33\u00b0C on December 17?",
+    "title": "Will there be 11 earthquakes of 5.5 or above magnitude worldwide?",
     "outcome": "No",
     "px": null,
     "size": null
    },
    {
     "ev": "resolved",
-    "ts": "2026-12-18T00:44:29",
+    "ts": "2026-12-21T18:52:29",
     "side": null,
-    "title": "Will \"My Winter Car\" win This Is My Job Now at the 2026 Steam Awards?",
-    "outcome": "No",
-    "px": null,
-    "size": null
-   },
-   {
-    "ev": "resolved",
-    "ts": "2026-12-18T00:44:28",
-    "side": null,
-    "title": "Will \"Moon Sweepers\" win This Is My Job Now at the 2026 Steam Awards?",
+    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
     "outcome": "No",
     "px": null,
     "size": null
    },
    {
     "ev": "paper_buy",
-    "ts": "2026-12-17T13:00:30",
+    "ts": "2026-12-20T22:42:01",
     "side": null,
-    "title": "No change in Bank of Mexico\u2019s interest rates after December 2026 meeting?",
+    "title": "Will there be 11 earthquakes of 5.5 or above magnitude worldwide?",
     "outcome": "No",
     "px": null,
     "size": null
    },
    {
     "ev": "paper_buy",
-    "ts": "2026-12-17T12:55:22",
+    "ts": "2026-12-20T21:56:05",
     "side": null,
-    "title": "Will the highest temperature in Panama City be 33\u00b0C on December 17?",
+    "title": "Will the highest temperature in London be 8\u00b0C on December 22?",
     "outcome": "No",
     "px": null,
     "size": null
    },
    {
     "ev": "resolved",
-    "ts": "2026-12-17T10:21:06",
+    "ts": "2026-12-20T21:54:48",
     "side": null,
-    "title": "Will the ECB announce a 50+ bps decrease at the December 2026 meeting?",
+    "title": "Will the lowest temperature in Hong Kong be 15\u00b0C on December 19?",
     "outcome": "No",
     "px": null,
     "size": null
    },
    {
     "ev": "resolved",
-    "ts": "2026-12-17T04:34:25",
+    "ts": "2026-12-19T15:03:34",
     "side": null,
-    "title": "Will FC Zl\u00edn vs. FC Viktoria Plze\u0148 end in a draw?",
-    "outcome": "No",
-    "px": null,
-    "size": null
-   },
-   {
-    "ev": "paper_buy",
-    "ts": "2026-12-14T09:00:03",
-    "side": null,
-    "title": "Will FC Zl\u00edn vs. FC Viktoria Plze\u0148 end in a draw?",
-    "outcome": "No",
-    "px": null,
-    "size": null
-   },
-   {
-    "ev": "paper_buy",
-    "ts": "2026-12-14T08:14:28",
-    "side": null,
-    "title": "Will \"My Winter Car\" win This Is My Job Now at the 2026 Steam Awards?",
-    "outcome": "No",
-    "px": null,
-    "size": null
-   },
-   {
-    "ev": "paper_buy",
-    "ts": "2026-12-14T08:14:27",
-    "side": null,
-    "title": "Will \"Moon Sweepers\" win This Is My Job Now at the 2026 Steam Awards?",
+    "title": "Will the highest temperature in Lucknow be 21\u00b0C on December 19?",
     "outcome": "No",
     "px": null,
     "size": null
    },
    {
     "ev": "resolved",
-    "ts": "2026-12-12T12:56:26",
+    "ts": "2026-12-19T12:17:40",
     "side": null,
-    "title": "Will the price of Bitcoin be above $34,000 on December 12?",
+    "title": "Will the price of Ethereum be greater than $1,900 on December 19?",
+    "outcome": "Yes",
+    "px": null,
+    "size": null
+   },
+   {
+    "ev": "paper_buy",
+    "ts": "2026-12-19T03:07:36",
+    "side": null,
+    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
+    "outcome": "No",
+    "px": null,
+    "size": null
+   },
+   {
+    "ev": "paper_buy",
+    "ts": "2026-12-19T03:02:31",
+    "side": null,
+    "title": "Will the highest temperature in Lucknow be 21\u00b0C on December 19?",
+    "outcome": "No",
+    "px": null,
+    "size": null
+   },
+   {
+    "ev": "paper_buy",
+    "ts": "2026-12-19T02:21:24",
+    "side": null,
+    "title": "Will the lowest temperature in Hong Kong be 15\u00b0C on December 19?",
+    "outcome": "No",
+    "px": null,
+    "size": null
+   },
+   {
+    "ev": "resolved",
+    "ts": "2026-12-19T02:18:24",
+    "side": null,
+    "title": "Will the highest temperature in Austin be between 68-69\u00b0F on December 18?",
     "outcome": "No",
     "px": null,
     "size": null
@@ -524,7 +524,7 @@
  },
  "btc_ladder": {
   "summary": {
-   "updated": "2026-12-18T02:27:13-05:00",
+   "updated": "2026-12-24T12:27:30-05:00",
    "name": "BTC Ladder (live)",
    "mode": "LIVE",
    "pairs": 23,
@@ -535,7 +535,7 @@
    "wins": 5,
    "losses": 2,
    "realized_pnl": 815.071,
-   "unrealized_pnl": 1790.3229,
+   "unrealized_pnl": 1599.0006,
    "paper_cash": 1575.071,
    "live_caps": {
     "per_trade": 3.0,
@@ -568,40 +568,40 @@
    {
     "horizon": "dec-2026",
     "kind": "dip",
-    "strike": 32500,
-    "intl_yes": 0.065,
-    "us_yes": 0.09,
-    "gap_points": 2.5,
+    "strike": 40000,
+    "intl_yes": 0.0435,
+    "us_yes": 0.06,
+    "gap_points": 1.65,
     "cheaper": "intl",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "reach",
-    "strike": 82500,
-    "intl_yes": 0.0045,
+    "strike": 72500,
+    "intl_yes": 0.0035,
     "us_yes": 0.02,
-    "gap_points": 1.55,
+    "gap_points": 1.65,
     "cheaper": "intl",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "reach",
-    "strike": 65000,
-    "intl_yes": 0.0195,
-    "us_yes": 0.03,
-    "gap_points": 1.05,
+    "strike": 77500,
+    "intl_yes": 0.004,
+    "us_yes": 0.02,
+    "gap_points": 1.6,
     "cheaper": "intl",
     "both_open": true
    },
    {
-    "horizon": "year-2026",
-    "kind": "reach",
-    "strike": 200000,
-    "intl_yes": 0.0005,
-    "us_yes": 0.01,
-    "gap_points": 0.95,
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 30000,
+    "intl_yes": 0.006,
+    "us_yes": 0.02,
+    "gap_points": 1.4,
     "cheaper": "intl",
     "both_open": true
    },
@@ -616,13 +616,43 @@
     "both_open": true
    },
    {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 40000,
-    "intl_yes": 0.3985,
-    "us_yes": 0.39,
+    "horizon": "year-2026",
+    "kind": "reach",
+    "strike": 140000,
+    "intl_yes": 0.001,
+    "us_yes": 0.01,
+    "gap_points": 0.9,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "reach",
+    "strike": 150000,
+    "intl_yes": 0.001,
+    "us_yes": 0.01,
+    "gap_points": 0.9,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "reach",
+    "strike": 200000,
+    "intl_yes": 0.001,
+    "us_yes": 0.01,
+    "gap_points": 0.9,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "year-2026",
+    "kind": "reach",
+    "strike": 100000,
+    "intl_yes": 0.0015,
+    "us_yes": 0.01,
     "gap_points": 0.85,
-    "cheaper": "us",
+    "cheaper": "intl",
     "both_open": true
    },
    {
@@ -638,30 +668,10 @@
    {
     "horizon": "year-2026",
     "kind": "reach",
-    "strike": 140000,
+    "strike": 130000,
     "intl_yes": 0.0015,
     "us_yes": 0.01,
     "gap_points": 0.85,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "year-2026",
-    "kind": "reach",
-    "strike": 150000,
-    "intl_yes": 0.0015,
-    "us_yes": 0.01,
-    "gap_points": 0.85,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "year-2026",
-    "kind": "reach",
-    "strike": 100000,
-    "intl_yes": 0.0025,
-    "us_yes": 0.01,
-    "gap_points": 0.75,
     "cheaper": "intl",
     "both_open": true
    },
@@ -669,39 +679,39 @@
     "horizon": "year-2026",
     "kind": "reach",
     "strike": 110000,
-    "intl_yes": 0.0025,
+    "intl_yes": 0.002,
     "us_yes": 0.01,
-    "gap_points": 0.75,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "year-2026",
-    "kind": "reach",
-    "strike": 130000,
-    "intl_yes": 0.0025,
-    "us_yes": 0.01,
-    "gap_points": 0.75,
+    "gap_points": 0.8,
     "cheaper": "intl",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "reach",
-    "strike": 67500,
-    "intl_yes": 0.0155,
+    "strike": 82500,
+    "intl_yes": 0.003,
     "us_yes": 0.01,
-    "gap_points": 0.55,
-    "cheaper": "us",
+    "gap_points": 0.7,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 37500,
+    "intl_yes": 0.0235,
+    "us_yes": 0.03,
+    "gap_points": 0.65,
+    "cheaper": "intl",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "dip",
     "strike": 35000,
-    "intl_yes": 0.125,
-    "us_yes": 0.13,
-    "gap_points": 0.5,
+    "intl_yes": 0.0145,
+    "us_yes": 0.02,
+    "gap_points": 0.55,
     "cheaper": "intl",
     "both_open": true
    },
@@ -709,9 +719,19 @@
     "horizon": "dec-2026",
     "kind": "reach",
     "strike": 80000,
-    "intl_yes": 0.006,
+    "intl_yes": 0.0045,
     "us_yes": 0.01,
-    "gap_points": 0.4,
+    "gap_points": 0.55,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "reach",
+    "strike": 75000,
+    "intl_yes": 0.005,
+    "us_yes": 0.01,
+    "gap_points": 0.5,
     "cheaper": "intl",
     "both_open": true
    },
@@ -719,70 +739,50 @@
     "horizon": "dec-2026",
     "kind": "reach",
     "strike": 70000,
-    "intl_yes": 0.0125,
+    "intl_yes": 0.0055,
     "us_yes": 0.01,
-    "gap_points": 0.25,
-    "cheaper": "us",
+    "gap_points": 0.45,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 32500,
+    "intl_yes": 0.0065,
+    "us_yes": 0.01,
+    "gap_points": 0.35,
+    "cheaper": "intl",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "reach",
-    "strike": 77500,
-    "intl_yes": 0.0075,
+    "strike": 65000,
+    "intl_yes": 0.0135,
     "us_yes": 0.01,
-    "gap_points": 0.25,
-    "cheaper": "intl",
+    "gap_points": 0.35,
+    "cheaper": "us",
     "both_open": true
    },
    {
     "horizon": "year-2026",
     "kind": "dip",
     "strike": 40000,
-    "intl_yes": 0.4015,
-    "us_yes": 0.4,
-    "gap_points": 0.15,
-    "cheaper": "us",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 37500,
-    "intl_yes": 0.229,
-    "us_yes": 0.23,
-    "gap_points": 0.1,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 30000,
-    "intl_yes": 0.0405,
+    "intl_yes": 0.042,
     "us_yes": 0.04,
-    "gap_points": 0.05,
+    "gap_points": 0.2,
     "cheaper": "us",
     "both_open": true
    },
    {
     "horizon": "dec-2026",
     "kind": "reach",
-    "strike": 75000,
-    "intl_yes": 0.0095,
+    "strike": 67500,
+    "intl_yes": 0.0085,
     "us_yes": 0.01,
-    "gap_points": 0.05,
+    "gap_points": 0.15,
     "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "reach",
-    "strike": 72500,
-    "intl_yes": 0.01,
-    "us_yes": 0.01,
-    "gap_points": 0.0,
-    "cheaper": "us",
     "both_open": true
    }
   ],
@@ -826,8 +826,8 @@
     "strike": 40000,
     "gap_at_open": 43.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 24.1069,
-    "mtm": 44.1069,
+    "u_pnl": 33.3376,
+    "mtm": 53.3376,
     "mode": "PAPER",
     "legs": [
      {
@@ -857,8 +857,8 @@
     "strike": 77500,
     "gap_at_open": 47.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 3.1833,
-    "mtm": 23.1833,
+    "u_pnl": 6.5867,
+    "mtm": 26.5867,
     "mode": "PAPER",
     "legs": [
      {
@@ -888,8 +888,8 @@
     "strike": 80000,
     "gap_at_open": 39.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 0.7891,
-    "mtm": 20.7891,
+    "u_pnl": 0.8191,
+    "mtm": 20.8191,
     "mode": "PAPER",
     "legs": [
      {
@@ -919,8 +919,8 @@
     "strike": 82500,
     "gap_at_open": 42.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 2.41,
-    "mtm": 22.41,
+    "u_pnl": 1.19,
+    "mtm": 21.19,
     "mode": "PAPER",
     "legs": [
      {
@@ -950,8 +950,8 @@
     "strike": 37500,
     "gap_at_open": 15.95,
     "opened_at": "2026-12-03T04:56:43-05:00",
-    "u_pnl": 219.2835,
-    "mtm": 239.2835,
+    "u_pnl": 21.7579,
+    "mtm": 41.7579,
     "mode": "PAPER",
     "legs": [
      {
@@ -981,8 +981,8 @@
     "strike": 200000,
     "gap_at_open": 97.85,
     "opened_at": "2026-12-10T08:06:05-05:00",
-    "u_pnl": 478.3333,
-    "mtm": 498.3333,
+    "u_pnl": 481.6667,
+    "mtm": 501.6667,
     "mode": "PAPER",
     "legs": [
      {
@@ -1012,8 +1012,8 @@
     "strike": 65000,
     "gap_at_open": 85.35,
     "opened_at": "2026-12-11T06:37:10-05:00",
-    "u_pnl": 68.1918,
-    "mtm": 88.1918,
+    "u_pnl": 67.5943,
+    "mtm": 87.5943,
     "mode": "PAPER",
     "legs": [
      {
@@ -1043,8 +1043,8 @@
     "strike": 30000,
     "gap_at_open": 44.0,
     "opened_at": "2026-12-15T12:25:31-05:00",
-    "u_pnl": 5.8567,
-    "mtm": 25.8567,
+    "u_pnl": 3.2133,
+    "mtm": 23.2133,
     "mode": "PAPER",
     "legs": [
      {
@@ -1105,8 +1105,8 @@
     "strike": 110000,
     "gap_at_open": 97.75,
     "opened_at": "2026-12-17T07:35:28-05:00",
-    "u_pnl": 485.0,
-    "mtm": 505.0,
+    "u_pnl": 483.0,
+    "mtm": 503.0,
     "mode": "PAPER",
     "legs": [
      {
@@ -1136,8 +1136,8 @@
     "strike": 150000,
     "gap_at_open": 97.85,
     "opened_at": "2026-12-17T07:35:28-05:00",
-    "u_pnl": 485.0,
-    "mtm": 505.0,
+    "u_pnl": 481.6667,
+    "mtm": 501.6667,
     "mode": "PAPER",
     "legs": [
      {
@@ -1207,6 +1207,97 @@
   ],
   "consistency": [],
   "events": [
+   {
+    "ev": "start",
+    "ts": "2026-12-24T12:07:46-05:00",
+    "key": null,
+    "gap": null,
+    "horizon": null,
+    "kind": null,
+    "strike": null,
+    "cheap": null,
+    "pnl": null,
+    "order_id": null,
+    "tx": null
+   },
+   {
+    "ev": "start",
+    "ts": "2026-12-18T18:39:30-05:00",
+    "key": null,
+    "gap": null,
+    "horizon": null,
+    "kind": null,
+    "strike": null,
+    "cheap": null,
+    "pnl": null,
+    "order_id": null,
+    "tx": null
+   },
+   {
+    "ev": "start",
+    "ts": "2026-12-18T17:09:06-05:00",
+    "key": null,
+    "gap": null,
+    "horizon": null,
+    "kind": null,
+    "strike": null,
+    "cheap": null,
+    "pnl": null,
+    "order_id": null,
+    "tx": null
+   },
+   {
+    "ev": "start",
+    "ts": "2026-12-18T15:56:54-05:00",
+    "key": null,
+    "gap": null,
+    "horizon": null,
+    "kind": null,
+    "strike": null,
+    "cheap": null,
+    "pnl": null,
+    "order_id": null,
+    "tx": null
+   },
+   {
+    "ev": "start",
+    "ts": "2026-12-18T15:35:54-05:00",
+    "key": null,
+    "gap": null,
+    "horizon": null,
+    "kind": null,
+    "strike": null,
+    "cheap": null,
+    "pnl": null,
+    "order_id": null,
+    "tx": null
+   },
+   {
+    "ev": "start",
+    "ts": "2026-12-18T13:42:48-05:00",
+    "key": null,
+    "gap": null,
+    "horizon": null,
+    "kind": null,
+    "strike": null,
+    "cheap": null,
+    "pnl": null,
+    "order_id": null,
+    "tx": null
+   },
+   {
+    "ev": "start",
+    "ts": "2026-12-18T11:38:53-05:00",
+    "key": null,
+    "gap": null,
+    "horizon": null,
+    "kind": null,
+    "strike": null,
+    "cheap": null,
+    "pnl": null,
+    "order_id": null,
+    "tx": null
+   },
    {
     "ev": "start",
     "ts": "2026-12-18T00:44:23-05:00",
@@ -1310,97 +1401,6 @@
     "pnl": null,
     "order_id": null,
     "tx": null
-   },
-   {
-    "ev": "live_blocked",
-    "ts": "2026-12-17T06:58:54-05:00",
-    "key": "year-2026|dip|40000",
-    "gap": null,
-    "horizon": null,
-    "kind": null,
-    "strike": null,
-    "cheap": null,
-    "pnl": null,
-    "order_id": null,
-    "tx": null
-   },
-   {
-    "ev": "live_blocked",
-    "ts": "2026-12-17T06:52:49-05:00",
-    "key": "year-2026|dip|40000",
-    "gap": null,
-    "horizon": null,
-    "kind": null,
-    "strike": null,
-    "cheap": null,
-    "pnl": null,
-    "order_id": null,
-    "tx": null
-   },
-   {
-    "ev": "live_blocked",
-    "ts": "2026-12-17T06:46:43-05:00",
-    "key": "year-2026|dip|40000",
-    "gap": null,
-    "horizon": null,
-    "kind": null,
-    "strike": null,
-    "cheap": null,
-    "pnl": null,
-    "order_id": null,
-    "tx": null
-   },
-   {
-    "ev": "live_blocked",
-    "ts": "2026-12-17T06:40:38-05:00",
-    "key": "year-2026|dip|40000",
-    "gap": null,
-    "horizon": null,
-    "kind": null,
-    "strike": null,
-    "cheap": null,
-    "pnl": null,
-    "order_id": null,
-    "tx": null
-   },
-   {
-    "ev": "live_blocked",
-    "ts": "2026-12-17T06:34:32-05:00",
-    "key": "year-2026|dip|40000",
-    "gap": null,
-    "horizon": null,
-    "kind": null,
-    "strike": null,
-    "cheap": null,
-    "pnl": null,
-    "order_id": null,
-    "tx": null
-   },
-   {
-    "ev": "live_blocked",
-    "ts": "2026-12-17T06:28:27-05:00",
-    "key": "year-2026|dip|40000",
-    "gap": null,
-    "horizon": null,
-    "kind": null,
-    "strike": null,
-    "cheap": null,
-    "pnl": null,
-    "order_id": null,
-    "tx": null
-   },
-   {
-    "ev": "live_blocked",
-    "ts": "2026-12-17T06:22:21-05:00",
-    "key": "year-2026|dip|40000",
-    "gap": null,
-    "horizon": null,
-    "kind": null,
-    "strike": null,
-    "cheap": null,
-    "pnl": null,
-    "order_id": null,
-    "tx": null
    }
   ],
   "live": {
@@ -1408,7 +1408,7 @@
    "blockers": [],
    "info": {
     "address_checked": "0xe32e038ee1CaDEFf02aEa9b07514C96C8B50B6D4",
-    "usdc_e": 0.0,
+    "usdc_e": null,
     "usdc": 0.0,
     "pusd": 11.697875,
     "pol": 12.436036035725763,
@@ -1423,16 +1423,16 @@
  },
  "btc_longshort": {
   "summary": {
-   "updated": "2026-12-18T02:26:51-05:00",
+   "updated": "2026-12-24T12:27:50-05:00",
    "name": "BTC Long/Short (live)",
    "mode": "LIVE",
    "signal": "SHORT",
-   "btc_px": 44768.45,
-   "etf_date": "17 Dec 2026",
-   "etf_total_m": -89.4,
+   "btc_px": 49746.32,
+   "etf_date": "24 Dec 2026",
+   "etf_total_m": 0.0,
    "etf_positive": false,
    "reasons": [
-    "BTC 44768.45 stayed below $58,700 for 1h+ (1h high 44907.44)"
+    "BTC 49746.32 stayed below $58,700 for 1h+ (1h high 49915.73)"
    ],
    "open": 0,
    "working": 0,
@@ -1452,35 +1452,35 @@
    "live_ready": true,
    "live_blockers": [],
    "scorecard_due": "2026-12-01",
-   "markets_scanned": 156
+   "markets_scanned": 155
   },
   "signal": {
    "state": "SHORT",
    "reasons": [
-    "BTC 44768.45 stayed below $58,700 for 1h+ (1h high 44907.44)"
+    "BTC 49746.32 stayed below $58,700 for 1h+ (1h high 49915.73)"
    ],
    "details": {
-    "price": 44768.45,
+    "price": 49746.32,
     "held_4h_above_60k": false,
     "below_58700_1h": true,
-    "min_low_4h": 44422.4,
-    "max_high_1h": 44907.44,
+    "min_low_4h": 48106.64,
+    "max_high_1h": 49915.73,
     "candles_4h": 48,
     "candles_1h": 12,
     "btc_source": "coinbase"
    },
    "etf": {
     "ok": true,
-    "date": "17 Dec 2026",
-    "total_m": -89.4,
+    "date": "24 Dec 2026",
+    "total_m": 0.0,
     "positive": false,
     "source": "farside.co.uk/btc",
-    "preliminary": false
+    "preliminary": true
    },
    "btc": {
     "ok": true,
     "source": "coinbase",
-    "price": 44768.45
+    "price": 49746.32
    }
   },
   "positions": [],
@@ -1489,140 +1489,141 @@
   "events": [
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:50-05:00",
+    "ts": "2026-12-24T12:27:48-05:00",
     "why": "wide_spread",
-    "slug": "will-ethbtc-dip-to-0pt0295-december-14-20-2026",
-    "title": "Will ETH/BTC dip to 0.0295 December 14-20?"
+    "slug": "will-ethbtc-dip-to-0pt0315-december-21-27-2026",
+    "title": "Will ETH/BTC dip to 0.0315 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:50-05:00",
+    "ts": "2026-12-24T12:27:48-05:00",
     "why": "wide_spread",
-    "slug": "will-ethbtc-dip-to-0pt0300-december-14-20-2026",
-    "title": "Will ETH/BTC dip to 0.0300 December 14-20?"
+    "slug": "will-ethbtc-reach-0pt0335-december-21-27-2026",
+    "title": "Will ETH/BTC reach 0.0335 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:49-05:00",
+    "ts": "2026-12-24T12:27:47-05:00",
     "why": "wide_spread",
-    "slug": "will-ethbtc-reach-0pt0335-december-14-20-2026",
-    "title": "Will ETH/BTC reach 0.0335 December 14-20?"
+    "slug": "will-ethbtc-reach-0pt0345-december-21-27-2026",
+    "title": "Will ETH/BTC reach 0.0345 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:49-05:00",
+    "ts": "2026-12-24T12:27:47-05:00",
     "why": "wide_spread",
-    "slug": "will-ethbtc-reach-0pt0355-december-14-20-2026",
-    "title": "Will ETH/BTC reach 0.0355 December 14-20?"
+    "slug": "will-ethbtc-reach-0pt0360-december-21-27-2026",
+    "title": "Will ETH/BTC reach 0.0360 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:49-05:00",
+    "ts": "2026-12-24T12:27:47-05:00",
+    "why": "wide_spread",
+    "slug": "will-ethbtc-reach-0pt0375-december-21-27-2026",
+    "title": "Will ETH/BTC reach 0.0375 December 21-27?"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2026-12-24T12:27:46-05:00",
     "why": "extreme_price",
-    "slug": "will-bitcoin-dip-to-37k-on-december-18-2026",
-    "title": "Will Bitcoin dip to $37,000 on December 18?"
+    "slug": "will-bitcoin-dip-to-32k-december-21-27-2026",
+    "title": "Will Bitcoin dip to $32,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:49-05:00",
+    "ts": "2026-12-24T12:27:46-05:00",
     "why": "extreme_price",
-    "slug": "will-bitcoin-dip-to-38k-on-december-18-2026",
-    "title": "Will Bitcoin dip to $38,000 on December 18?"
+    "slug": "will-bitcoin-dip-to-34k-december-21-27-2026",
+    "title": "Will Bitcoin dip to $34,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:49-05:00",
+    "ts": "2026-12-24T12:27:46-05:00",
     "why": "extreme_price",
-    "slug": "will-bitcoin-dip-to-39k-on-december-18-2026",
-    "title": "Will Bitcoin dip to $39,000 on December 18?"
+    "slug": "will-bitcoin-dip-to-36k-december-21-27-2026",
+    "title": "Will Bitcoin dip to $36,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:48-05:00",
+    "ts": "2026-12-24T12:27:45-05:00",
     "why": "extreme_price",
-    "slug": "will-bitcoin-dip-to-40k-on-december-18-2026",
-    "title": "Will Bitcoin dip to $40,000 on December 18?"
+    "slug": "will-bitcoin-dip-to-38k-december-21-27-2026",
+    "title": "Will Bitcoin dip to $38,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:48-05:00",
+    "ts": "2026-12-24T12:27:45-05:00",
     "why": "extreme_price",
-    "slug": "will-bitcoin-dip-to-41k-on-december-18-2026",
-    "title": "Will Bitcoin dip to $41,000 on December 18?"
+    "slug": "will-bitcoin-dip-to-40k-december-21-27-2026",
+    "title": "Will Bitcoin dip to $40,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:47-05:00",
+    "ts": "2026-12-24T12:27:45-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-dip-to-42k-december-21-27-2026",
+    "title": "Will Bitcoin dip to $42,000 December 21-27?"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2026-12-24T12:27:45-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-dip-to-44k-december-21-27-2026",
+    "title": "Will Bitcoin dip to $44,000 December 21-27?"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2026-12-24T12:27:44-05:00",
+    "why": "extreme_price",
+    "slug": "will-bitcoin-reach-50k-december-21-27-2026",
+    "title": "Will Bitcoin reach $50,000 December 21-27?"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2026-12-24T12:27:44-05:00",
     "why": "min_size_exceeds_cap",
-    "slug": "will-bitcoin-reach-47k-on-december-18-2026"
+    "slug": "will-bitcoin-reach-52k-december-21-27-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:47-05:00",
-    "why": "extreme_price",
-    "slug": "will-bitcoin-reach-48k-on-december-18-2026",
-    "title": "Will Bitcoin reach $48,000 on December 18?"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2026-12-18T02:26:47-05:00",
-    "why": "extreme_price",
-    "slug": "will-bitcoin-reach-49k-on-december-18-2026",
-    "title": "Will Bitcoin reach $49,000 on December 18?"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2026-12-18T02:26:47-05:00",
-    "why": "extreme_price",
-    "slug": "will-bitcoin-reach-50k-on-december-18-2026",
-    "title": "Will Bitcoin reach $50,000 on December 18?"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2026-12-18T02:26:47-05:00",
-    "why": "extreme_price",
-    "slug": "will-bitcoin-reach-51k-on-december-18-2026",
-    "title": "Will Bitcoin reach $51,000 on December 18?"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2026-12-18T02:26:47-05:00",
-    "why": "extreme_price",
-    "slug": "will-bitcoin-reach-52k-on-december-18-2026",
-    "title": "Will Bitcoin reach $52,000 on December 18?"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2026-12-18T02:26:47-05:00",
+    "ts": "2026-12-24T12:27:44-05:00",
     "why": "min_size_exceeds_cap",
-    "slug": "will-bitcoin-dip-to-44k-december-14-20-2026-from-december-17"
+    "slug": "will-bitcoin-reach-54k-december-21-27-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:47-05:00",
+    "ts": "2026-12-24T12:27:44-05:00",
     "why": "extreme_price",
-    "slug": "will-bitcoin-dip-to-32k-december-14-20-2026",
-    "title": "Will Bitcoin dip to $32,000 December 14-20?"
+    "slug": "will-bitcoin-reach-56k-december-21-27-2026",
+    "title": "Will Bitcoin reach $56,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:46-05:00",
-    "why": "min_size_exceeds_cap",
-    "slug": "will-bitcoin-reach-48k-december-14-20-2026"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2026-12-18T02:26:46-05:00",
+    "ts": "2026-12-24T12:27:44-05:00",
     "why": "extreme_price",
-    "slug": "will-bitcoin-dip-to-34k-december-14-20-2026",
-    "title": "Will Bitcoin dip to $34,000 December 14-20?"
+    "slug": "will-bitcoin-reach-58k-december-21-27-2026",
+    "title": "Will Bitcoin reach $58,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-18T02:26:46-05:00",
+    "ts": "2026-12-24T12:27:43-05:00",
     "why": "extreme_price",
-    "slug": "will-bitcoin-dip-to-36k-december-14-20-2026",
-    "title": "Will Bitcoin dip to $36,000 December 14-20?"
+    "slug": "will-bitcoin-reach-60k-december-21-27-2026",
+    "title": "Will Bitcoin reach $60,000 December 21-27?"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2026-12-24T12:27:43-05:00",
+    "why": "wide_spread",
+    "slug": "will-bitcoin-dip-to-40k-on-december-24-2026",
+    "title": "Will Bitcoin dip to $40,000 on December 24?"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2026-12-24T12:27:43-05:00",
+    "why": "wide_spread",
+    "slug": "will-bitcoin-dip-to-41k-on-december-24-2026",
+    "title": "Will Bitcoin dip to $41,000 on December 24?"
    }
   ],
   "live": {
@@ -1630,7 +1631,7 @@
    "blockers": [],
    "info": {
     "address_checked": "0xe32e038ee1CaDEFf02aEa9b07514C96C8B50B6D4",
-    "usdc_e": 0.0,
+    "usdc_e": null,
     "usdc": 0.0,
     "pusd": 11.697875,
     "pol": 12.436036035725763,
