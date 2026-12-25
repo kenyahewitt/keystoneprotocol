@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:53:35.583245+00:00",
+ "generated": "2026-12-25T01:29:53.073529+00:00",
  "note": "Public, read-only agent telemetry. Paper page never trades real funds.",
  "sol_sniper": {
   "closed_trades": 449,
@@ -218,8 +218,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "AVEvRL",
-    "mint": "AVEvRLhPZPh9o8npoKGbtPrpBsW8EA4cogh6TCuppump",
+    "symbol": "3vdv3o",
+    "mint": "3vdv3oJEzWzPKETjRUsxPhxqSboqVEqPjRhHYfV5pump",
     "confidence": null,
     "reason": null
    },
@@ -227,8 +227,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "3nQYxp",
-    "mint": "3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump",
+    "symbol": "Fo3XNo",
+    "mint": "Fo3XNoSr66emqbrqy8SEbNJT14uT6v1y9S6QdW5jpump",
     "confidence": null,
     "reason": null
    },
@@ -236,8 +236,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "EfoaLS",
-    "mint": "EfoaLSbvc2xYr1dSxWEdcvbcSXhxSMbKR8iqC1dvpump",
+    "symbol": "5bJb9L",
+    "mint": "5bJb9LTTogDd9HATCypShSpb9QeL24hyb7XQ8ZVLpump",
     "confidence": null,
     "reason": null
    },
@@ -245,8 +245,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "FpwikR",
-    "mint": "FpwikRAg5F7dP4Hs3NsxD9Ru2sZNuPzJGpGNA7mWUiUz",
+    "symbol": "GbbXyH",
+    "mint": "GbbXyHJv6hY17bQLFaocRWWJh3QaKkjBR2hZgbJApump",
     "confidence": null,
     "reason": null
    },
@@ -254,8 +254,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "9gccJR",
-    "mint": "9gccJR6mohn1ZjANn3tAmgGXx7fwVgcusnV87vPepump",
+    "symbol": "5Fw11B",
+    "mint": "5Fw11Bo3zUB3Vn3yTVd4fR6E8UMn8D9aqT5PKVUmpump",
     "confidence": null,
     "reason": null
    },
@@ -263,8 +263,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "3yvqG1",
-    "mint": "3yvqG1UqbDFE7AKvnu7FMm8vDNuJDTQb8JMpniUFpump",
+    "symbol": "BX4Dqo",
+    "mint": "BX4Dqon3xCDcvbELZ9DXHGtdW6GG9v2CcCGFccbr21VA",
     "confidence": null,
     "reason": null
    },
@@ -272,8 +272,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "AqmXFT",
-    "mint": "AqmXFTdhzjswCzCYeS1HHvgEFMGnrLnvcdcCHuJHdU2o",
+    "symbol": "GMRVMa",
+    "mint": "GMRVMaYa5CHW14ipPaMgawLgpk1rM41UrgKLJfhfpump",
     "confidence": null,
     "reason": null
    },
@@ -281,8 +281,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "BSvgDQ",
-    "mint": "BSvgDQpz7sgXacJD2htbAQZGSFu3b8joHeKAskY7pump",
+    "symbol": "3ikRLU",
+    "mint": "3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump",
     "confidence": null,
     "reason": null
    },
@@ -290,8 +290,17 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "4hR1zo",
-    "mint": "4hR1zoTTyXzYHPhRRH5s2XvejLQgzLb4JPtpSD5Qpump",
+    "symbol": "GDJNz8",
+    "mint": "GDJNz8UQTzEY5xyBekjper41fEnzqDQd8tyrscq2pump",
+    "confidence": null,
+    "reason": null
+   },
+   {
+    "time": null,
+    "side": "buy",
+    "chain": "solana",
+    "symbol": "FEw2La",
+    "mint": "FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump",
     "confidence": null,
     "reason": null
    },
@@ -317,8 +326,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "Ultron",
-    "mint": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
+    "symbol": "AVEvRL",
+    "mint": "AVEvRLhPZPh9o8npoKGbtPrpBsW8EA4cogh6TCuppump",
     "confidence": null,
     "reason": null
    },
@@ -326,8 +335,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "7Y3PRi",
-    "mint": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
+    "symbol": "3nQYxp",
+    "mint": "3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump",
     "confidence": null,
     "reason": null
    },
@@ -335,17 +344,8 @@
     "time": null,
     "side": "buy",
     "chain": "solana",
-    "symbol": "5cDP6Y",
-    "mint": "5cDP6YnBqUtycvveZxJ3Qd2vrGPXo81xEnLzox6ppump",
-    "confidence": null,
-    "reason": null
-   },
-   {
-    "time": null,
-    "side": "buy",
-    "chain": "solana",
-    "symbol": "matMa9",
-    "mint": "matMa9owYCqEeiQ7ctoFDsYbjsufnbHZBLA3x1dRLne",
+    "symbol": "EfoaLS",
+    "mint": "EfoaLSbvc2xYr1dSxWEdcvbcSXhxSMbKR8iqC1dvpump",
     "confidence": null,
     "reason": null
    }
@@ -371,7 +371,7 @@
  },
  "polycopy": {
   "summary": {
-   "updated": "2026-12-24T19:53:24",
+   "updated": "2026-12-24T20:29:32",
    "cash": -0.0089,
    "trades": 105,
    "open": 9,
@@ -381,7 +381,7 @@
    "realized_pnl": -62.5349,
    "open_cost": 37.474,
    "avg_slippage_vs_leader": 0.0047,
-   "skips": 48033,
+   "skips": 48080,
    "fee_note": "taker fee = base_fee_bps/1e4*min(p,1-p)*shares, base_fee from clob /fee-rate per token (assumption)"
   },
   "events": [
@@ -524,7 +524,7 @@
  },
  "btc_ladder": {
   "summary": {
-   "updated": "2026-12-24T19:52:52-05:00",
+   "updated": "2026-12-24T20:28:31-05:00",
    "name": "BTC Ladder (live)",
    "mode": "LIVE",
    "pairs": 23,
@@ -535,7 +535,7 @@
    "wins": 5,
    "losses": 2,
    "realized_pnl": 815.071,
-   "unrealized_pnl": 1609.4954,
+   "unrealized_pnl": 1609.4826,
    "paper_cash": 1575.071,
    "live_caps": {
     "per_trade": 3.0,
@@ -609,9 +609,9 @@
     "horizon": "year-2026",
     "kind": "dip",
     "strike": 40000,
-    "intl_yes": 0.0505,
+    "intl_yes": 0.0465,
     "us_yes": 0.06,
-    "gap_points": 0.95,
+    "gap_points": 1.35,
     "cheaper": "intl",
     "both_open": true
    },
@@ -666,6 +666,16 @@
     "both_open": true
    },
    {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 40000,
+    "intl_yes": 0.0515,
+    "us_yes": 0.06,
+    "gap_points": 0.85,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
     "horizon": "year-2026",
     "kind": "reach",
     "strike": 100000,
@@ -692,16 +702,6 @@
     "intl_yes": 0.0015,
     "us_yes": 0.01,
     "gap_points": 0.85,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 40000,
-    "intl_yes": 0.052,
-    "us_yes": 0.06,
-    "gap_points": 0.8,
     "cheaper": "intl",
     "both_open": true
    },
@@ -739,9 +739,19 @@
     "horizon": "dec-2026",
     "kind": "reach",
     "strike": 70000,
-    "intl_yes": 0.0055,
+    "intl_yes": 0.005,
     "us_yes": 0.01,
-    "gap_points": 0.45,
+    "gap_points": 0.5,
+    "cheaper": "intl",
+    "both_open": true
+   },
+   {
+    "horizon": "dec-2026",
+    "kind": "dip",
+    "strike": 35000,
+    "intl_yes": 0.018,
+    "us_yes": 0.02,
+    "gap_points": 0.2,
     "cheaper": "intl",
     "both_open": true
    },
@@ -759,19 +769,9 @@
     "horizon": "dec-2026",
     "kind": "reach",
     "strike": 67500,
-    "intl_yes": 0.008,
+    "intl_yes": 0.0085,
     "us_yes": 0.01,
-    "gap_points": 0.2,
-    "cheaper": "intl",
-    "both_open": true
-   },
-   {
-    "horizon": "dec-2026",
-    "kind": "dip",
-    "strike": 35000,
-    "intl_yes": 0.019,
-    "us_yes": 0.02,
-    "gap_points": 0.1,
+    "gap_points": 0.15,
     "cheaper": "intl",
     "both_open": true
    },
@@ -826,8 +826,8 @@
     "strike": 40000,
     "gap_at_open": 43.0,
     "opened_at": "2026-12-01T00:17:30-05:00",
-    "u_pnl": 33.5556,
-    "mtm": 53.5556,
+    "u_pnl": 33.5428,
+    "mtm": 53.5428,
     "mode": "PAPER",
     "legs": [
      {
@@ -1423,16 +1423,16 @@
  },
  "btc_longshort": {
   "summary": {
-   "updated": "2026-12-24T19:51:25-05:00",
+   "updated": "2026-12-24T20:24:53-05:00",
    "name": "BTC Long/Short (live)",
    "mode": "LIVE",
    "signal": "SHORT",
-   "btc_px": 49365.27,
+   "btc_px": 49406.62,
    "etf_date": "24 Dec 2026",
    "etf_total_m": 5.2,
    "etf_positive": true,
    "reasons": [
-    "BTC 49365.27 stayed below $58,700 for 1h+ (1h high 49390.93)"
+    "BTC 49406.62 stayed below $58,700 for 1h+ (1h high 49546.65)"
    ],
    "open": 0,
    "working": 0,
@@ -1452,19 +1452,19 @@
    "live_ready": true,
    "live_blockers": [],
    "scorecard_due": "2026-12-01",
-   "markets_scanned": 135
+   "markets_scanned": 156
   },
   "signal": {
    "state": "SHORT",
    "reasons": [
-    "BTC 49365.27 stayed below $58,700 for 1h+ (1h high 49390.93)"
+    "BTC 49406.62 stayed below $58,700 for 1h+ (1h high 49546.65)"
    ],
    "details": {
-    "price": 49365.27,
+    "price": 49406.62,
     "held_4h_above_60k": false,
     "below_58700_1h": true,
-    "min_low_4h": 48383.25,
-    "max_high_1h": 49390.93,
+    "min_low_4h": 48388.06,
+    "max_high_1h": 49546.65,
     "candles_4h": 48,
     "candles_1h": 12,
     "btc_source": "coinbase"
@@ -1480,7 +1480,7 @@
    "btc": {
     "ok": true,
     "source": "coinbase",
-    "price": 49365.27
+    "price": 49406.62
    }
   },
   "positions": [],
@@ -1489,139 +1489,139 @@
   "events": [
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:20-05:00",
+    "ts": "2026-12-24T20:24:37-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-dip-to-0pt0315-december-21-27-2026",
     "title": "Will ETH/BTC dip to 0.0315 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:20-05:00",
+    "ts": "2026-12-24T20:24:36-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-reach-0pt0335-december-21-27-2026",
     "title": "Will ETH/BTC reach 0.0335 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:20-05:00",
+    "ts": "2026-12-24T20:24:36-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-reach-0pt0345-december-21-27-2026",
     "title": "Will ETH/BTC reach 0.0345 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:19-05:00",
+    "ts": "2026-12-24T20:24:36-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-reach-0pt0360-december-21-27-2026",
     "title": "Will ETH/BTC reach 0.0360 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:19-05:00",
+    "ts": "2026-12-24T20:24:35-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-reach-0pt0375-december-21-27-2026",
     "title": "Will ETH/BTC reach 0.0375 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:19-05:00",
+    "ts": "2026-12-24T20:24:35-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-32k-december-21-27-2026",
     "title": "Will Bitcoin dip to $32,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:19-05:00",
+    "ts": "2026-12-24T20:24:34-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-34k-december-21-27-2026",
     "title": "Will Bitcoin dip to $34,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:19-05:00",
+    "ts": "2026-12-24T20:24:34-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-36k-december-21-27-2026",
     "title": "Will Bitcoin dip to $36,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:18-05:00",
+    "ts": "2026-12-24T20:24:34-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-38k-december-21-27-2026",
     "title": "Will Bitcoin dip to $38,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:18-05:00",
+    "ts": "2026-12-24T20:24:34-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-40k-december-21-27-2026",
     "title": "Will Bitcoin dip to $40,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:18-05:00",
+    "ts": "2026-12-24T20:24:34-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-42k-december-21-27-2026",
     "title": "Will Bitcoin dip to $42,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:18-05:00",
+    "ts": "2026-12-24T20:24:33-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-44k-december-21-27-2026",
     "title": "Will Bitcoin dip to $44,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:18-05:00",
+    "ts": "2026-12-24T20:24:33-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-52k-december-21-27-2026"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:17-05:00",
+    "ts": "2026-12-24T20:24:32-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-54k-december-21-27-2026",
     "title": "Will Bitcoin reach $54,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:17-05:00",
+    "ts": "2026-12-24T20:24:32-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-56k-december-21-27-2026",
     "title": "Will Bitcoin reach $56,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:17-05:00",
+    "ts": "2026-12-24T20:24:32-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-58k-december-21-27-2026",
     "title": "Will Bitcoin reach $58,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:17-05:00",
+    "ts": "2026-12-24T20:24:32-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-60k-december-21-27-2026",
     "title": "Will Bitcoin reach $60,000 December 21-27?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:17-05:00",
+    "ts": "2026-12-24T20:24:31-05:00",
     "why": "wide_spread",
     "slug": "will-bitcoin-dip-to-40k-on-december-24-2026",
     "title": "Will Bitcoin dip to $40,000 on December 24?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:16-05:00",
+    "ts": "2026-12-24T20:24:31-05:00",
     "why": "wide_spread",
     "slug": "will-bitcoin-dip-to-41k-on-december-24-2026",
     "title": "Will Bitcoin dip to $41,000 on December 24?"
    },
    {
     "ev": "skip_market",
-    "ts": "2026-12-24T19:51:11-05:00",
+    "ts": "2026-12-24T20:24:31-05:00",
     "why": "wide_spread",
     "slug": "will-bitcoin-dip-to-42k-on-december-24-2026",
     "title": "Will Bitcoin dip to $42,000 on December 24?"
