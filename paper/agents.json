@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T05:28:50.642674+00:00",
+ "generated": "2027-01-02T05:53:57.843001+00:00",
  "note": "Public, read-only agent telemetry. Paper page never trades real funds.",
  "sol_sniper": {
   "closed_trades": 450,
@@ -371,7 +371,7 @@
  },
  "polycopy": {
   "summary": {
-   "updated": "2027-01-02T00:28:26",
+   "updated": "2027-01-02T00:53:48",
    "cash": -0.0074,
    "trades": 109,
    "open": 9,
@@ -381,7 +381,7 @@
    "realized_pnl": -64.9909,
    "open_cost": 35.0165,
    "avg_slippage_vs_leader": 0.0036,
-   "skips": 55854,
+   "skips": 55900,
    "fee_note": "taker fee = base_fee_bps/1e4*min(p,1-p)*shares, base_fee from clob /fee-rate per token (assumption)"
   },
   "events": [
@@ -524,7 +524,7 @@
  },
  "btc_ladder": {
   "summary": {
-   "updated": "2027-01-02T00:28:44-05:00",
+   "updated": "2027-01-02T00:53:10-05:00",
    "name": "BTC Ladder (live)",
    "mode": "LIVE",
    "pairs": 0,
@@ -1192,16 +1192,16 @@
  },
  "btc_longshort": {
   "summary": {
-   "updated": "2027-01-02T00:28:49-05:00",
+   "updated": "2027-01-02T00:50:15-05:00",
    "name": "BTC Long/Short (live)",
    "mode": "LIVE",
    "signal": "SHORT",
-   "btc_px": 46742.17,
+   "btc_px": 46718.6,
    "etf_date": "31 Dec 2026",
    "etf_total_m": -32.4,
    "etf_positive": false,
    "reasons": [
-    "BTC 46742.17 stayed below $58,700 for 1h+ (1h high 47120.14)"
+    "BTC 46718.60 stayed below $58,700 for 1h+ (1h high 47043.87)"
    ],
    "open": 0,
    "working": 0,
@@ -1221,19 +1221,19 @@
    "live_ready": true,
    "live_blockers": [],
    "scorecard_due": "2026-12-01",
-   "markets_scanned": 158
+   "markets_scanned": 137
   },
   "signal": {
    "state": "SHORT",
    "reasons": [
-    "BTC 46742.17 stayed below $58,700 for 1h+ (1h high 47120.14)"
+    "BTC 46718.60 stayed below $58,700 for 1h+ (1h high 47043.87)"
    ],
    "details": {
-    "price": 46742.17,
+    "price": 46718.6,
     "held_4h_above_60k": false,
     "below_58700_1h": true,
-    "min_low_4h": 46685.41,
-    "max_high_1h": 47120.14,
+    "min_low_4h": 46660.87,
+    "max_high_1h": 47043.87,
     "candles_4h": 48,
     "candles_1h": 12,
     "btc_source": "coinbase"
@@ -1249,7 +1249,7 @@
    "btc": {
     "ok": true,
     "source": "coinbase",
-    "price": 46742.17
+    "price": 46718.6
    }
   },
   "positions": [],
@@ -1258,140 +1258,139 @@
   "events": [
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:49-05:00",
+    "ts": "2027-01-02T00:50:15-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-dip-to-0pt0305-december-28-january-3-2027",
     "title": "Will ETH/BTC dip to 0.0305 December 28-January 3?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:49-05:00",
+    "ts": "2027-01-02T00:50:15-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-dip-to-0pt0310-december-28-january-3-2027",
     "title": "Will ETH/BTC dip to 0.0310 December 28-January 3?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:49-05:00",
+    "ts": "2027-01-02T00:50:15-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-dip-to-0pt0315-december-28-january-3-2027",
     "title": "Will ETH/BTC dip to 0.0315 December 28-January 3?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:49-05:00",
+    "ts": "2027-01-02T00:50:14-05:00",
     "why": "wide_spread",
     "slug": "will-ethbtc-reach-0pt0340-december-28-january-3-2027",
     "title": "Will ETH/BTC reach 0.0340 December 28-January 3?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:48-05:00",
+    "ts": "2027-01-02T00:50:14-05:00",
     "why": "no_book",
     "slug": "will-ethbtc-reach-0pt0350-december-28-january-3-2027",
     "title": "Will ETH/BTC reach 0.0350 December 28-January 3?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:48-05:00",
+    "ts": "2027-01-02T00:50:14-05:00",
     "why": "no_book",
     "slug": "will-ethbtc-reach-0pt0365-december-28-january-3-2027",
     "title": "Will ETH/BTC reach 0.0365 December 28-January 3?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:48-05:00",
+    "ts": "2027-01-02T00:50:14-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-39k-on-january-2-2027",
     "title": "Will Bitcoin dip to $39,000 on January 2?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:48-05:00",
+    "ts": "2027-01-02T00:50:14-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-40k-on-january-2-2027",
     "title": "Will Bitcoin dip to $40,000 on January 2?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:48-05:00",
+    "ts": "2027-01-02T00:50:14-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-41k-on-january-2-2027",
     "title": "Will Bitcoin dip to $41,000 on January 2?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:48-05:00",
+    "ts": "2027-01-02T00:50:14-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-42k-on-january-2-2027",
     "title": "Will Bitcoin dip to $42,000 on January 2?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:48-05:00",
+    "ts": "2027-01-02T00:50:14-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-dip-to-43k-on-january-2-2027",
     "title": "Will Bitcoin dip to $43,000 on January 2?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:47-05:00",
+    "ts": "2027-01-02T00:50:13-05:00",
+    "why": "min_size_exceeds_cap",
+    "slug": "will-bitcoin-dip-to-46k-on-january-2-2027"
+   },
+   {
+    "ev": "skip_market",
+    "ts": "2027-01-02T00:50:13-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-48k-on-january-2-2027"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:47-05:00",
+    "ts": "2027-01-02T00:50:13-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-49k-on-january-2-2027"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:47-05:00",
+    "ts": "2027-01-02T00:50:13-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-50k-on-january-2-2027",
     "title": "Will Bitcoin reach $50,000 on January 2?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:47-05:00",
+    "ts": "2027-01-02T00:50:13-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-51k-on-january-2-2027",
     "title": "Will Bitcoin reach $51,000 on January 2?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:47-05:00",
+    "ts": "2027-01-02T00:50:12-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-52k-on-january-2-2027",
     "title": "Will Bitcoin reach $52,000 on January 2?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:46-05:00",
+    "ts": "2027-01-02T00:50:12-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-53k-on-january-2-2027",
     "title": "Will Bitcoin reach $53,000 on January 2?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:46-05:00",
+    "ts": "2027-01-02T00:50:12-05:00",
     "why": "extreme_price",
     "slug": "will-bitcoin-reach-54k-on-january-2-2027",
     "title": "Will Bitcoin reach $54,000 on January 2?"
    },
    {
     "ev": "skip_market",
-    "ts": "2027-01-02T00:28:46-05:00",
+    "ts": "2027-01-02T00:50:12-05:00",
     "why": "min_size_exceeds_cap",
     "slug": "will-bitcoin-reach-50k-december-28-january-3-2027-from-december-31"
-   },
-   {
-    "ev": "skip_market",
-    "ts": "2027-01-02T00:28:46-05:00",
-    "why": "extreme_price",
-    "slug": "will-bitcoin-dip-to-34k-december-28-january-3-2027",
-    "title": "Will Bitcoin dip to $34,000 December 28-January 3?"
    }
   ],
   "live": {
